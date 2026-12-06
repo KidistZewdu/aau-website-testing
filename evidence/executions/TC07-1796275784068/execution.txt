@@ -1,0 +1,20 @@
+Test case: TC07 / TS07 - Undergraduate Program Search
+Method: Java + Selenium WebDriver + TestNG
+Started (UTC): 2026-12-03T05:29:44.075131200Z
+Test data: Undergraduate; Amharic
+Java: 21.0.10
+Operating system: Windows 11 10.0
+Browser: chrome 154.0.8037.95
+Displayed result count: 1
+Result: BA in Amharic Language, Literature and Folklore | Type: UG
+Undergraduate selected: true
+Entered keyword: Amharic
+Matching program: BA in Amharic Language, Literature and Folklore
+Matching program type: UG
+Automated check: PASS
+Actual result: At least one program matched Amharic and showed UG/Undergraduate in the same row.
+Final page URL: https://www.aau.edu.et/A-to-Z_listing
+Cleanup: Closed the automated browser after capture.
+Finished (UTC): 2026-12-03T05:34:55.141232200Z
+Scope: One filter-and-keyword combination; program details were not expanded.
+Wait note: Two seconds of stable displayed rows is a settling heuristic, not proof of network completion.

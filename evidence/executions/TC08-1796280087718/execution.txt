@@ -1,0 +1,58 @@
+Test case: TC08 / TS08 - Announcement Pagination Using the Mouse
+Method: Java + Selenium WebDriver + TestNG
+Started (UTC): 2026-12-03T06:41:27.721219600Z
+Test data: All Announcements; page 1 to page 2; mouse
+Java: 21.0.10
+Operating system: Windows 11 10.0
+[REDACTED: local path or directory contact detail]
+STEP: Starting Chrome
+Browser: chrome 154.0.8037.95
+STEP: Opening Announcements
+STEP: Checking All Announcements and page 1 prerequisites
+Page 1 recorded (UTC): 2026-12-03T06:46:37.627372800Z
+Page 1 URL: https://www.aau.edu.et/announcements
+Page 1 selected page: 1
+Page 1 All Announcements selected: true
+Page 1 Previous available: false
+Page 1 displayed title count: 10
+Page 1 unique title count: 10
+Page 1 title 1: AAU Connect Volume XX celebrates Student Innovation in Motion
+Page 1 title 2: External Vaccancy Announcement
+Page 1 title 3: For Addis Ababa University undergraduate students
+Page 1 title 4: አስቸኳይ ማስታወቂያ!
+Page 1 title 5: AAU Connect September 2026, Edition XIX Continental Recognition
+Page 1 title 6: Gate Digital Access Control and Library Pphoto Submission
+Page 1 title 7: Upcoming PhD Dissertation Defenses – School of Law
+Page 1 title 8: AAU Connect Vol XVIII
+Page 1 title 9: Announcement for Extension Program (Last)
+Page 1 title 10: LLM Admitted Students List – Regular and Extension Programs (2019 E.C.)
+STEP: Saving page 1 screenshots
+STEP: Clicking numeric 2 once with the mouse
+STEP: Waiting for page 2 entries to differ from page 1
+Page 2 recorded (UTC): 2026-12-03T06:46:42.630127100Z
+Page 2 URL: https://www.aau.edu.et/announcements
+Page 2 selected page: 2
+Page 2 All Announcements selected: true
+Page 2 Previous available: true
+Page 2 displayed title count: 10
+Page 2 unique title count: 10
+Page 2 title 1: Announcement for Extension Program
+Page 2 title 2: Last Call for applications for admission to graduate programs for the First Semester of 2026/27 (2019 E.C.) Academic Year
+Page 2 title 3: Calendar Reminder for Year 2 and above students of Addis Ababa University
+Page 2 title 4: All first-year undergraduate students admitted to Addis Ababa University’s Regular Program for the 2019 E.C. Academic Year
+Page 2 title 5: PhD in Law Entrance Examination
+Page 2 title 6: Final announcement for AAU Graduate Admission Test (AAU - GAT)
+Page 2 title 7: Second Round AAU Undergraduate Admission Test (UAT) Schedule
+Page 2 title 8: 2nd Round and Final Notice to all applicants who missed the first round application to enroll in the Regular and Extension Undergraduate programs on Self-Sponsored basis at Addis Ababa University for the 2026/27 (2019 E.C.) academic year
+Page 2 title 9: ADDIS ABABA UNIVERSITY SCHOOL OF LAW 2026/2027 ACADEMIC YEAR APPLICANTS FOR SCHOOL OF LAW GRADUATE PROGRAMS APPROVED FOR ENTRANCE EXAM (Updated)
+Page 2 title 10: AAU Undergraduate Admission Test (UAT) Schedule
+Different title sets: true
+STEP: Saving page 2 screenshots
+Automated check: PASS
+Actual result: Page 2 displayed a different set of announcement titles, page 2 was selected, and Previous was available. All Announcements remained selected.
+Final page URL: https://www.aau.edu.et/announcements
+Cleanup: Closed the automated browser after capture.
+Finished (UTC): 2026-12-03T06:46:44.291548600Z
+Scope: One mouse transition from page 1 to page 2. Previous and announcement details were not opened.
+Wait note: Two seconds of stable titles is a settling heuristic. The 60-second waits are execution safeguards, not performance criteria.
+Screenshot scope: results images show the browser viewport; this log records all displayed main-list titles.
