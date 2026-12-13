@@ -1,6 +1,14 @@
 /target/
+/evidence/
+/exports/
+/reviews/
+/completion-output/
+/temp/
+/regenerated-reports/
+.mvn/
 .idea/
 .vscode/
+__pycache__/
 *.class
 *.log
 .env

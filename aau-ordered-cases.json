@@ -1,0 +1,2392 @@
+{
+  "sourceFile": "AAU_Software_Testing_Report_on edit.docx",
+  "sourceSha256": "839cfd63c97ddcfa3d4dbea5fc8e3d52db30c4997ff1a8a328b077f4899581fd",
+  "cases": [
+    {
+      "id": "TC01",
+      "scenario": "TS01 (Emergency Services Contact Information)",
+      "title": "Verify emergency-service information",
+      "fields": {
+        "Test Case ID": "TC01",
+        "Test Scenario": "TS01 (Emergency Services Contact Information)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Emergency Services directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify emergency-service information",
+        "Description/Summary of Test": "Check the clarity and completeness of the emergency information published in the displayed directory entries.",
+        "Pre-condition": "A desktop browser and internet connection are available, and the AAU homepage can be opened.",
+        "Dependencies": "No dependency on another test case. Requires the public homepage, its Emergency Services link, and the directory content.",
+        "Test Steps": "1. Open https://www.aau.edu.et/ and scroll to the footer.\n2. Under Essentials, select Emergency Services and wait for the directory to finish loading.\n3. Read every row on the displayed directory page and record its Office, Service, and Phone Number values.\n4. Check that office and service names are meaningful and that published contact details are complete.\n5. Check for unexplained test labels. Record the page URL, pagination, pages inspected, and screenshot evidence.",
+        "Test Data": "Office, Service, and Phone Number values in all rows on the displayed directory page.",
+        "Expected Results": "The directory displays clearly identified emergency offices or services with complete published contact information. The inspected entries contain no unexplained test labels.",
+        "Post-Condition": "Record the inspected directory entries, page URL, pagination and screenshots. Save the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC01EmergencyServicesTest",
+      "presentation": "# TC01 Verify emergency-service information\n\n**Purpose**\n\nCheck the clarity and completeness of the emergency information published in the displayed directory entries.\n\n**Preconditions and test data**\n\nA desktop browser and internet connection are available, and the AAU homepage can be opened. Office, Service, and Phone Number values in all rows on the displayed directory page.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/ and scroll to the footer.\n2. Under Essentials, select Emergency Services and wait for the directory to finish loading.\n3. Read every row on the displayed directory page and record its Office, Service, and Phone Number values.\n4. Check that office and service names are meaningful and that published contact details are complete.\n5. Check for unexplained test labels. Record the page URL, pagination, pages inspected, and screenshot evidence.\n\n**Expected result**\n\nThe directory displays clearly identified emergency offices or services with complete published contact information. The inspected entries contain no unexplained test labels.\n\n**Evidence and limitations**\n\nRecord the inspected directory entries, page URL, pagination and screenshots. Save the execution log. Hybrid testing: use Selenium for navigation and evidence capture, then review the displayed information manually. Check the inspected entries only. Do not call the telephone numbers or claim that ownership or connectivity is verified.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC02",
+      "scenario": "TS01 (Emergency Services Contact Information)",
+      "title": "Verify the Emergency Services link",
+      "fields": {
+        "Test Case ID": "TC02",
+        "Test Scenario": "TS01 (Emergency Services Contact Information)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Emergency Services directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify the Emergency Services link",
+        "Description/Summary of Test": "Check whether the footer link opens the correct directory.",
+        "Pre-condition": "AAU homepage and internet access are available.",
+        "Dependencies": "Homepage and Emergency Services footer link.",
+        "Test Steps": "1. Open the AAU homepage.\n2. Scroll to the footer.\n3. Select Emergency Services under Essentials.\n4. Check the page title and displayed directory.",
+        "Test Data": "Emergency Services link.",
+        "Expected Results": "The link opens the Emergency Services directory and displays the Office, Service and Phone Number fields.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC02EmergencyServicesLinkTest",
+      "presentation": "# TC02 Verify the Emergency Services link\n\n**Purpose**\n\nCheck whether the footer link opens the correct directory.\n\n**Preconditions and test data**\n\nAAU homepage and internet access are available. Emergency Services link.\n\n**Demonstration steps**\n\n1. Open the AAU homepage.\n2. Scroll to the footer.\n3. Select Emergency Services under Essentials.\n4. Check the page title and displayed directory.\n\n**Expected result**\n\nThe link opens the Emergency Services directory and displays the Office, Service and Phone Number fields.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Automated navigation test. Content correctness is checked separately.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC03",
+      "scenario": "TS01 (Emergency Services Contact Information)",
+      "title": "Verify emergency telephone number format",
+      "fields": {
+        "Test Case ID": "TC03",
+        "Test Scenario": "TS01 (Emergency Services Contact Information)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Emergency Services directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify emergency telephone number format",
+        "Description/Summary of Test": "Check the format and completeness of displayed emergency telephone numbers.",
+        "Pre-condition": "Emergency Services is accessible.",
+        "Dependencies": "Published directory entries.",
+        "Test Steps": "1. Open Emergency Services.\n2. Inspect the telephone value for each displayed entry.\n3. Check for missing or incomplete telephone numbers.\n4. Record the inspected rows and any problems.",
+        "Test Data": "Published telephone values on the inspected directory page.",
+        "Expected Results": "Each listed number has a complete, understandable telephone number format, or its unavailability is clearly stated. Unexplained incomplete values fail the check.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC03EmergencyTelephoneFormatTest",
+      "presentation": "# TC03 Verify emergency telephone number format\n\n**Purpose**\n\nCheck the format and completeness of displayed emergency telephone numbers.\n\n**Preconditions and test data**\n\nEmergency Services is accessible. Published telephone values on the inspected directory page.\n\n**Demonstration steps**\n\n1. Open Emergency Services.\n2. Inspect the telephone value for each displayed entry.\n3. Check for missing or incomplete telephone numbers.\n4. Record the inspected rows and any problems.\n\n**Expected result**\n\nEach listed number has a complete, understandable telephone number format, or its unavailability is clearly stated. Unexplained incomplete values fail the check.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Manual content review. Do not call any number or claim that its ownership or connectivity is verified.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC04",
+      "scenario": "TS01 (Emergency Services Contact Information)",
+      "title": "Verify directory pagination",
+      "fields": {
+        "Test Case ID": "TC04",
+        "Test Scenario": "TS01 (Emergency Services Contact Information)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Emergency Services directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify directory pagination",
+        "Description/Summary of Test": "Check the available pagination controls and page boundaries.",
+        "Pre-condition": "The directory and its pagination controls are accessible.",
+        "Dependencies": "Directory pagination.",
+        "Test Steps": "1. Open the directory.\n2. Record the selected page and available page numbers.\n3. Check Previous on the first page and Next at the last page.\n4. If another page is available, use Next and check the selected page.",
+        "Test Data": "Previous, Next and available page numbers.",
+        "Expected Results": "Previous is disabled on the first page and Next is disabled on the last page. An available Next control opens the following page.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC04EmergencyDirectoryPaginationTest",
+      "presentation": "# TC04 Verify directory pagination\n\n**Purpose**\n\nCheck the available pagination controls and page boundaries.\n\n**Preconditions and test data**\n\nThe directory and its pagination controls are accessible. Previous, Next and available page numbers.\n\n**Demonstration steps**\n\n1. Open the directory.\n2. Record the selected page and available page numbers.\n3. Check Previous on the first page and Next at the last page.\n4. If another page is available, use Next and check the selected page.\n\n**Expected result**\n\nPrevious is disabled on the first page and Next is disabled on the last page. An available Next control opens the following page.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional and boundary testing. If only one page exists, check the two disabled controls.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC05",
+      "scenario": "TS02 (Campus Telephone Information)",
+      "title": "Verify completeness of two campus telephone entries",
+      "fields": {
+        "Test Case ID": "TC05",
+        "Test Scenario": "TS02 (Campus Telephone Information)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public Contact us directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify completeness of two campus telephone entries",
+        "Description/Summary of Test": "Check and record the telephone information for the two selected campuses separately.",
+        "Pre-condition": "The Contact us directory can be opened, and the Sefereselam Campus and Commerce Campus entries can be identified.",
+        "Dependencies": "No dependency on another test case. Requires the public contact directory and the two named entries.",
+        "Test Steps": "1. Open https://www.aau.edu.et/contactus and wait for the directory entries to load.\n2. Locate Sefereselam Campus and record its Phone Number value exactly.\n3. Locate Commerce Campus and record its Phone Number value exactly.\n4. For each entry, check for a complete published number or a clear unavailable-information statement.\n5. Record the result for each campus and capture evidence showing its name and telephone field.",
+        "Test Data": "Sefereselam Campus; Commerce Campus.",
+        "Expected Results": "Both campus entries provide complete published telephone numbers or clearly state that the information is unavailable. Both entries must meet this condition for the case to pass.",
+        "Post-Condition": "Record both campus names, their telephone values, screenshots and the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC05CampusTelephoneCompletenessTest",
+      "presentation": "# TC05 Verify completeness of two campus telephone entries\n\n**Purpose**\n\nCheck and record the telephone information for the two selected campuses separately.\n\n**Preconditions and test data**\n\nThe Contact us directory can be opened, and the Sefereselam Campus and Commerce Campus entries can be identified. Sefereselam Campus; Commerce Campus.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/contactus and wait for the directory entries to load.\n2. Locate Sefereselam Campus and record its Phone Number value exactly.\n3. Locate Commerce Campus and record its Phone Number value exactly.\n4. For each entry, check for a complete published number or a clear unavailable-information statement.\n5. Record the result for each campus and capture evidence showing its name and telephone field.\n\n**Expected result**\n\nBoth campus entries provide complete published telephone numbers or clearly state that the information is unavailable. Both entries must meet this condition for the case to pass.\n\n**Evidence and limitations**\n\nRecord both campus names, their telephone values, screenshots and the execution log. Hybrid testing: use Selenium for evidence capture and manual content review. Check the two named campuses only. Do not call the telephone numbers.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC06",
+      "scenario": "TS02 (Campus Telephone Information)",
+      "title": "Verify consistency of campus contact information",
+      "fields": {
+        "Test Case ID": "TC06",
+        "Test Scenario": "TS02 (Campus Telephone Information)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Contact us directory",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify consistency of campus contact information",
+        "Description/Summary of Test": "Check whether each selected campus remains associated with its contact information after reloading.",
+        "Pre-condition": "Contact us is accessible and both campus entries can be identified.",
+        "Dependencies": "Sefereselam Campus and Commerce Campus.",
+        "Test Steps": "1. Open Contact us.\n2. Record each selected campus name and telephone value.\n3. Reload once.\n4. Locate both campuses again.\n5. Compare the names and their associated values.",
+        "Test Data": "Sefereselam Campus and Commerce Campus.",
+        "Expected Results": "Each campus remains identifiable and its telephone information is associated with the correct entry. Unexpected changes are investigated before classification.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC06CampusTelephoneConsistencyTest",
+      "presentation": "# TC06 Verify consistency of campus contact information\n\n**Purpose**\n\nCheck whether each selected campus remains associated with its contact information after reloading.\n\n**Preconditions and test data**\n\nContact us is accessible and both campus entries can be identified. Sefereselam Campus and Commerce Campus.\n\n**Demonstration steps**\n\n1. Open Contact us.\n2. Record each selected campus name and telephone value.\n3. Reload once.\n4. Locate both campuses again.\n5. Compare the names and their associated values.\n\n**Expected result**\n\nEach campus remains identifiable and its telephone information is associated with the correct entry. Unexpected changes are investigated before classification.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Content consistency test. Do not call published numbers. Number completeness is assessed separately in TC05.\n",
+      "suites": [
+        "TSU01"
+      ]
+    },
+    {
+      "id": "TC07",
+      "scenario": "TS03 (Monthly Archive Destinations)",
+      "title": "Verify two November 2026 archive links",
+      "fields": {
+        "Test Case ID": "TC07",
+        "Test Scenario": "TS03 (Monthly Archive Destinations)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Monthly Archives",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify two November 2026 archive links",
+        "Description/Summary of Test": "Check the news and announcement destinations reached through the selected archive records.",
+        "Pre-condition": "Monthly Archives is accessible, November 2026 can be selected, and the workshop news item and announcement listed in Test Data can be identified in the results.",
+        "Dependencies": "No dependency on another test case. Requires the archive filters and both source records; destination availability is tested by this case.",
+        "Test Steps": "1. Open https://www.aau.edu.et/archives.\n2. Select November and 2026, click Get Archive, and wait for the results to load.\n3. Open the workshop article from the archive results. Record its destination URL, displayed title, and content or error.\n4. Return to Monthly Archives. Select November 2026 again and click Get Archive if the filters have reset.\n5. Open the announcement from the archive results and record its destination URL, title, and content or error.\n6. Compare both destinations with their selected records and save separate outcomes and evidence.",
+        "Test Data": "Month: November. Year: 2026. Workshop: Addis Ababa University and Martin Luther University Open International Workshop on Just Transitions and Climate Governance (27 November 2026). Announcement: External Vaccancy Announcement (20 November 2026). Titles are kept as displayed.",
+        "Expected Results": "Both archive records open their matching detail pages with the correct titles and readable content. Both samples must meet the expectation for the case to pass.",
+        "Post-Condition": "Record both archive destinations separately, including their URLs and screenshots. Save the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC07NovemberArchiveDestinationsTest",
+      "presentation": "# TC07 Verify two November 2026 archive links\n\n**Purpose**\n\nCheck the news and announcement destinations reached through the selected archive records.\n\n**Preconditions and test data**\n\nMonthly Archives is accessible, November 2026 can be selected, and the workshop news item and announcement listed in Test Data can be identified in the results. Month: November. Year: 2026. Workshop: Addis Ababa University and Martin Luther University Open International Workshop on Just Transitions and Climate Governance (27 November 2026). Announcement: External Vaccancy Announcement (20 November 2026). Titles are kept as displayed.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/archives.\n2. Select November and 2026, click Get Archive, and wait for the results to load.\n3. Open the workshop article from the archive results. Record its destination URL, displayed title, and content or error.\n4. Return to Monthly Archives. Select November 2026 again and click Get Archive if the filters have reset.\n5. Open the announcement from the archive results and record its destination URL, title, and content or error.\n6. Compare both destinations with their selected records and save separate outcomes and evidence.\n\n**Expected result**\n\nBoth archive records open their matching detail pages with the correct titles and readable content. Both samples must meet the expectation for the case to pass.\n\n**Evidence and limitations**\n\nRecord both archive destinations separately, including their URLs and screenshots. Save the execution log. Automated functional navigation testing. Record the visible page content or error. Do not report an HTTP status code unless it is measured. If either sample is missing, record the limitation.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC08",
+      "scenario": "TS03 (Monthly Archive Destinations)",
+      "title": "Verify filtering by month and year",
+      "fields": {
+        "Test Case ID": "TC08",
+        "Test Scenario": "TS03 (Monthly Archive Destinations)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Monthly Archives",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify filtering by month and year",
+        "Description/Summary of Test": "Check whether dated records match the selected archive period.",
+        "Pre-condition": "Monthly Archives and its filters are accessible.",
+        "Dependencies": "Month, year and Get Archive controls.",
+        "Test Steps": "1. Open Monthly Archives.\n2. Select November 2026.\n3. Click Get Archive.\n4. Wait for results.\n5. Compare displayed dates with the selected period.",
+        "Test Data": "November 2026.",
+        "Expected Results": "Displayed dated archive records belong to November 2026. If there are no records, a clear empty-result state is shown.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC08ArchiveMonthYearFilterTest",
+      "presentation": "# TC08 Verify filtering by month and year\n\n**Purpose**\n\nCheck whether dated records match the selected archive period.\n\n**Preconditions and test data**\n\nMonthly Archives and its filters are accessible. November 2026.\n\n**Demonstration steps**\n\n1. Open Monthly Archives.\n2. Select November 2026.\n3. Click Get Archive.\n4. Wait for results.\n5. Compare displayed dates with the selected period.\n\n**Expected result**\n\nDisplayed dated archive records belong to November 2026. If there are no records, a clear empty-result state is shown.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Positive filter testing. Record the dates and any undated records separately.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC09",
+      "scenario": "TS03 (Monthly Archive Destinations)",
+      "title": "Verify changing the archive month",
+      "fields": {
+        "Test Case ID": "TC09",
+        "Test Scenario": "TS03 (Monthly Archive Destinations)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Monthly Archives",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify changing the archive month",
+        "Description/Summary of Test": "Check whether the result area updates after changing the month.",
+        "Pre-condition": "November 2026 and another month are available.",
+        "Dependencies": "Archive filter controls.",
+        "Test Steps": "1. Open Monthly Archives.\n2. Select November 2026 and apply the filter.\n3. Record the dates.\n4. Select October 2026 if available, otherwise record another available month.\n5. Apply the filter and check the new dates and result state.",
+        "Test Data": "November 2026 and October 2026, or another recorded available month.",
+        "Expected Results": "The new results correspond to the second selected month and year, or a clear empty-result state appears.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC09ArchiveChangeMonthTest",
+      "presentation": "# TC09 Verify changing the archive month\n\n**Purpose**\n\nCheck whether the result area updates after changing the month.\n\n**Preconditions and test data**\n\nNovember 2026 and another month are available. November 2026 and October 2026, or another recorded available month.\n\n**Demonstration steps**\n\n1. Open Monthly Archives.\n2. Select November 2026 and apply the filter.\n3. Record the dates.\n4. Select October 2026 if available, otherwise record another available month.\n5. Apply the filter and check the new dates and result state.\n\n**Expected result**\n\nThe new results correspond to the second selected month and year, or a clear empty-result state appears.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional filter testing. Record the exact second month before execution.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC10",
+      "scenario": "TS04 (Feedback for an Unmatched Search)",
+      "title": "Verify feedback after an unmatched search",
+      "fields": {
+        "Test Case ID": "TC10",
+        "Test Scenario": "TS04 (Feedback for an Unmatched Search)",
+        "Test Priority": "P3 - Secondary usability",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify feedback after an unmatched search",
+        "Description/Summary of Test": "Check the feedback displayed after submitting the selected negative search input.",
+        "Pre-condition": "The public search interface is accessible. A search for library can establish the starting results page.",
+        "Dependencies": "No dependency on another test case. Establish the library results in this case setup, even if TC16 has not been run.",
+        "Test Steps": "1. Open the AAU homepage, activate the header search, enter library, and submit it to open the search page.\n2. Select All if category filters are available, click SEARCH, and wait for the library results.\n3. Clear the main search field completely and enter zzqaunmatched20261126.\n4. Click SEARCH and allow the result area to finish updating.\n5. Check whether the settled result area displays a clear no-results explanation and whether the search controls remain usable.\n6. Record the entered keyword, feedback, page URL, and screenshot evidence.",
+        "Test Data": "Starting keyword: library. Unmatched keyword: zzqaunmatched20261126. Category: All, when available.",
+        "Expected Results": "When the submitted keyword has no matches, the page clearly explains that no results were found and keeps the search controls usable.",
+        "Post-Condition": "Record the keyword, search feedback, page URL and screenshots. Save the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC10UnmatchedSearchFeedbackTest",
+      "presentation": "# TC10 Verify feedback after an unmatched search\n\n**Purpose**\n\nCheck the feedback displayed after submitting the selected negative search input.\n\n**Preconditions and test data**\n\nThe public search interface is accessible. A search for library can establish the starting results page. Starting keyword: library. Unmatched keyword: zzqaunmatched20261126. Category: All, when available.\n\n**Demonstration steps**\n\n1. Open the AAU homepage, activate the header search, enter library, and submit it to open the search page.\n2. Select All if category filters are available, click SEARCH, and wait for the library results.\n3. Clear the main search field completely and enter zzqaunmatched20261126.\n4. Click SEARCH and allow the result area to finish updating.\n5. Check whether the settled result area displays a clear no-results explanation and whether the search controls remain usable.\n6. Record the entered keyword, feedback, page URL, and screenshot evidence.\n\n**Expected result**\n\nWhen the submitted keyword has no matches, the page clearly explains that no results were found and keeps the search controls usable.\n\n**Evidence and limitations**\n\nRecord the keyword, search feedback, page URL and screenshots. Save the execution log. Negative search testing. If the submitted search cannot be confirmed as complete, mark the case Blocked. An unchanged URL alone is not a failure. The observation allowance is not a performance requirement.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC11",
+      "scenario": "TS04 (Feedback for an Unmatched Search)",
+      "title": "Verify an unmatched keyword from the homepage",
+      "fields": {
+        "Test Case ID": "TC11",
+        "Test Scenario": "TS04 (Feedback for an Unmatched Search)",
+        "Test Priority": "P3 - Secondary usability",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify an unmatched keyword from the homepage",
+        "Description/Summary of Test": "Check no-results feedback when searching directly from the homepage.",
+        "Pre-condition": "The homepage search control is available.",
+        "Dependencies": "Public website search.",
+        "Test Steps": "1. Open the homepage search.\n2. Enter the unmatched keyword.\n3. Submit once.\n4. Wait until the result update can be confirmed.\n5. Inspect the result area and search controls.",
+        "Test Data": "zzqaunmatched20261126.",
+        "Expected Results": "A completed search with no matches displays a clear no-results message and leaves the search controls usable.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC11HomepageUnmatchedSearchTest",
+      "presentation": "# TC11 Verify an unmatched keyword from the homepage\n\n**Purpose**\n\nCheck no-results feedback when searching directly from the homepage.\n\n**Preconditions and test data**\n\nThe homepage search control is available. zzqaunmatched20261126.\n\n**Demonstration steps**\n\n1. Open the homepage search.\n2. Enter the unmatched keyword.\n3. Submit once.\n4. Wait until the result update can be confirmed.\n5. Inspect the result area and search controls.\n\n**Expected result**\n\nA completed search with no matches displays a clear no-results message and leaves the search controls usable.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Negative search test. Mark Blocked if completion cannot be confirmed. If matches exist, select and record a different harmless unmatched term.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC12",
+      "scenario": "TS04 (Feedback for an Unmatched Search)",
+      "title": "Verify searching again after an unmatched search",
+      "fields": {
+        "Test Case ID": "TC12",
+        "Test Scenario": "TS04 (Feedback for an Unmatched Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify searching again after an unmatched search",
+        "Description/Summary of Test": "Check whether a user can recover from an empty result and search again.",
+        "Pre-condition": "The search interface is accessible.",
+        "Dependencies": "A completed unmatched search and a known matching keyword.",
+        "Test Steps": "1. Submit the unmatched keyword.\n2. Confirm the completed empty-result state.\n3. Clear the field and enter library.\n4. Submit the new search.\n5. Check the updated results.",
+        "Test Data": "zzqaunmatched20261126 and library.",
+        "Expected Results": "The search controls remain usable and the second search displays relevant library results when matching content exists.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC12SearchAfterNoResultsTest",
+      "presentation": "# TC12 Verify searching again after an unmatched search\n\n**Purpose**\n\nCheck whether a user can recover from an empty result and search again.\n\n**Preconditions and test data**\n\nThe search interface is accessible. zzqaunmatched20261126 and library.\n\n**Demonstration steps**\n\n1. Submit the unmatched keyword.\n2. Confirm the completed empty-result state.\n3. Clear the field and enter library.\n4. Submit the new search.\n5. Check the updated results.\n\n**Expected result**\n\nThe search controls remain usable and the second search displays relevant library results when matching content exists.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional recovery testing. Do not mark Fail solely because the URL stays unchanged.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC13",
+      "scenario": "TS04 (Feedback for an Unmatched Search)",
+      "title": "Verify search with an empty keyword",
+      "fields": {
+        "Test Case ID": "TC13",
+        "Test Scenario": "TS04 (Feedback for an Unmatched Search)",
+        "Test Priority": "P3 - Secondary usability",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify search with an empty keyword",
+        "Description/Summary of Test": "Check how the search interface responds when no keyword is entered.",
+        "Pre-condition": "Public search is accessible.",
+        "Dependencies": "Keyword field and search control.",
+        "Test Steps": "1. Open the search interface.\n2. Clear the keyword field.\n3. Select Search.\n4. Wait for any update.\n5. Check feedback and usability of the search controls.",
+        "Test Data": "Empty keyword, same selected category.",
+        "Expected Results": "The search handles empty input clearly, either by preventing submission with appropriate feedback or displaying a clear default result state. The controls remain usable.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC13EmptySearchKeywordTest",
+      "presentation": "# TC13 Verify search with an empty keyword\n\n**Purpose**\n\nCheck how the search interface responds when no keyword is entered.\n\n**Preconditions and test data**\n\nPublic search is accessible. Empty keyword, same selected category.\n\n**Demonstration steps**\n\n1. Open the search interface.\n2. Clear the keyword field.\n3. Select Search.\n4. Wait for any update.\n5. Check feedback and usability of the search controls.\n\n**Expected result**\n\nThe search handles empty input clearly, either by preventing submission with appropriate feedback or displaying a clear default result state. The controls remain usable.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Negative and empty-input testing. Expected behaviour is a coursework expectation; confirm if documented behaviour differs.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC14",
+      "scenario": "TS05 (Public Portal Programs Navigation)",
+      "title": "Verify the public Programs control",
+      "fields": {
+        "Test Case ID": "TC14",
+        "Test Scenario": "TS05 (Public Portal Programs Navigation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public portal landing page",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify the public Programs control",
+        "Description/Summary of Test": "Check whether Programs provides program information or a working route to it on two attempts.",
+        "Pre-condition": "A desktop browser and internet connection are available. This case uses only the public portal and requires no account.",
+        "Dependencies": "No dependency on another test case. The Programs interaction requires an accessible public landing page and a visible Programs control.",
+        "Test Steps": "1. Open https://portal.aau.edu.et/ and allow the landing page to load.\n2. If the page remains blank, reload once. If access still prevents assessment, record Blocked and the obstacle, then stop this case.\n3. Select Programs and observe any new page, menu, tab, or inline content.\n4. If a menu appears, select a relevant program-information option and inspect its destination.\n5. Wait for loading to settle and record the resulting URL, visible program information, or error.\n6. Reopen the same landing page and repeat the same Programs route once. Record both interaction outcomes separately.",
+        "Test Data": "Programs in the public portal navigation; the same relevant menu option on both attempts, if a menu appears.",
+        "Expected Results": "On both attempts, Programs displays usable program information or a working route to it. Any selected menu option leads to relevant program information.",
+        "Post-Condition": "Record both Programs interactions and save their screenshots and execution logs. Leave the account fields untouched.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC14PublicProgramsControlTest",
+      "presentation": "# TC14 Verify the public Programs control\n\n**Purpose**\n\nCheck whether Programs provides program information or a working route to it on two attempts.\n\n**Preconditions and test data**\n\nA desktop browser and internet connection are available. This case uses only the public portal and requires no account. Programs in the public portal navigation; the same relevant menu option on both attempts, if a menu appears.\n\n**Demonstration steps**\n\n1. Open https://portal.aau.edu.et/ and allow the landing page to load.\n2. If the page remains blank, reload once. If access still prevents assessment, record Blocked and the obstacle, then stop this case.\n3. Select Programs and observe any new page, menu, tab, or inline content.\n4. If a menu appears, select a relevant program-information option and inspect its destination.\n5. Wait for loading to settle and record the resulting URL, visible program information, or error.\n6. Reopen the same landing page and repeat the same Programs route once. Record both interaction outcomes separately.\n\n**Expected result**\n\nOn both attempts, Programs displays usable program information or a working route to it. Any selected menu option leads to relevant program information.\n\n**Evidence and limitations**\n\nRecord both Programs interactions and save their screenshots and execution logs. Leave the account fields untouched. Automated navigation with manual content review. Check public pages only. If loading prevents reliable assessment, record the obstacle. The observation allowance is not a performance requirement.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC15",
+      "scenario": "TS05 (Public Portal Programs Navigation)",
+      "title": "Verify Programs navigation using the keyboard",
+      "fields": {
+        "Test Case ID": "TC15",
+        "Test Scenario": "TS05 (Public Portal Programs Navigation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "University portal",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify Programs navigation using the keyboard",
+        "Description/Summary of Test": "Check access to public program information using keyboard controls.",
+        "Pre-condition": "The portal landing page is accessible and Programs is displayed.",
+        "Dependencies": "Programs navigation control.",
+        "Test Steps": "1. Open the public portal.\n2. Use Tab to reach Programs.\n3. Activate the control using Enter or Space as appropriate.\n4. If a menu appears, choose a relevant option using the keyboard.\n5. Inspect the destination or displayed content.",
+        "Test Data": "Tab, Enter, Space and Programs.",
+        "Expected Results": "Programs can be reached and activated using the keyboard, and it provides program information or a working route to it.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC15ProgramsKeyboardNavigationTest",
+      "presentation": "# TC15 Verify Programs navigation using the keyboard\n\n**Purpose**\n\nCheck access to public program information using keyboard controls.\n\n**Preconditions and test data**\n\nThe portal landing page is accessible and Programs is displayed. Tab, Enter, Space and Programs.\n\n**Demonstration steps**\n\n1. Open the public portal.\n2. Use Tab to reach Programs.\n3. Activate the control using Enter or Space as appropriate.\n4. If a menu appears, choose a relevant option using the keyboard.\n5. Inspect the destination or displayed content.\n\n**Expected result**\n\nPrograms can be reached and activated using the keyboard, and it provides program information or a working route to it.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Manual functional and accessibility test. No account required.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC16",
+      "scenario": "TS06 (Library Keyword Search)",
+      "title": "Verify search results for library",
+      "fields": {
+        "Test Case ID": "TC16",
+        "Test Scenario": "TS06 (Library Keyword Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify search results for library",
+        "Description/Summary of Test": "Check the results returned for one relevant public-information keyword.",
+        "Pre-condition": "A desktop browser and internet connection are available, and the public website search can be opened.",
+        "Dependencies": "No dependency on another test case. Requires the public search interface; search results are assessed by this case.",
+        "Test Steps": "1. Open the AAU homepage, activate the header search, enter library, and submit it to open the search page.\n2. Select All if category filters are available.\n3. Clear the main search field, enter library, and click SEARCH.\n4. Wait for the result list to finish updating.\n5. Check that the list is not empty and contains at least one library-related item. Record its title, the page URL, and evidence.",
+        "Test Data": "Keyword: library. Category: All, when available.",
+        "Expected Results": "The search displays a nonempty list containing at least one library-related result.",
+        "Post-Condition": "Record the selected keyword, relevant result titles, page URL and supporting evidence. Close the browser after evidence capture.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC16LibraryKeywordResultsTest",
+      "presentation": "# TC16 Verify search results for library\n\n**Purpose**\n\nCheck the results returned for one relevant public-information keyword.\n\n**Preconditions and test data**\n\nA desktop browser and internet connection are available, and the public website search can be opened. Keyword: library. Category: All, when available.\n\n**Demonstration steps**\n\n1. Open the AAU homepage, activate the header search, enter library, and submit it to open the search page.\n2. Select All if category filters are available.\n3. Clear the main search field, enter library, and click SEARCH.\n4. Wait for the result list to finish updating.\n5. Check that the list is not empty and contains at least one library-related item. Record its title, the page URL, and evidence.\n\n**Expected result**\n\nThe search displays a nonempty list containing at least one library-related result.\n\n**Evidence and limitations**\n\nRecord the selected keyword, relevant result titles, page URL and supporting evidence. Close the browser after evidence capture. Positive functional search testing using Java, Selenium WebDriver, TestNG and Maven. Result destinations are checked separately in TC18.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC17",
+      "scenario": "TS06 (Library Keyword Search)",
+      "title": "Verify a capitalized search keyword",
+      "fields": {
+        "Test Case ID": "TC17",
+        "Test Scenario": "TS06 (Library Keyword Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify a capitalized search keyword",
+        "Description/Summary of Test": "Check whether a change in capitalization affects search relevance.",
+        "Pre-condition": "Public search is accessible.",
+        "Dependencies": "Public search with the same category selected.",
+        "Test Steps": "1. Search for library.\n2. Record the relevant results.\n3. Search for Library using the same category.\n4. Wait for the new results.\n5. Compare their relevance.",
+        "Test Data": "library and Library.",
+        "Expected Results": "Both variations display relevant library information when matching content exists.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC17CapitalizedLibrarySearchTest",
+      "presentation": "# TC17 Verify a capitalized search keyword\n\n**Purpose**\n\nCheck whether a change in capitalization affects search relevance.\n\n**Preconditions and test data**\n\nPublic search is accessible. library and Library.\n\n**Demonstration steps**\n\n1. Search for library.\n2. Record the relevant results.\n3. Search for Library using the same category.\n4. Wait for the new results.\n5. Compare their relevance.\n\n**Expected result**\n\nBoth variations display relevant library information when matching content exists.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Case-insensitive matching is a coursework expectation, not an official requirement. Counts need not be identical.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC18",
+      "scenario": "TS06 (Library Keyword Search)",
+      "title": "Verify opening a library search result",
+      "fields": {
+        "Test Case ID": "TC18",
+        "Test Scenario": "TS06 (Library Keyword Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify opening a library search result",
+        "Description/Summary of Test": "Check whether a selected library result opens the correct content.",
+        "Pre-condition": "A relevant library result is available.",
+        "Dependencies": "Public search and a result link.",
+        "Test Steps": "1. Search for library.\n2. Select and record one relevant result.\n3. Click the result.\n4. Wait for the destination.\n5. Compare its title and content with the selected result.",
+        "Test Data": "library and one recorded library-related result.",
+        "Expected Results": "The selected result opens the corresponding readable content without a page error.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC18LibraryResultDestinationTest",
+      "presentation": "# TC18 Verify opening a library search result\n\n**Purpose**\n\nCheck whether a selected library result opens the correct content.\n\n**Preconditions and test data**\n\nA relevant library result is available. library and one recorded library-related result.\n\n**Demonstration steps**\n\n1. Search for library.\n2. Select and record one relevant result.\n3. Click the result.\n4. Wait for the destination.\n5. Compare its title and content with the selected result.\n\n**Expected result**\n\nThe selected result opens the corresponding readable content without a page error.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Automated navigation with manual content review if needed.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC19",
+      "scenario": "TS06 (Library Keyword Search)",
+      "title": "Verify search category filtering",
+      "fields": {
+        "Test Case ID": "TC19",
+        "Test Scenario": "TS06 (Library Keyword Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify search category filtering",
+        "Description/Summary of Test": "Check whether changing the search category updates the results appropriately.",
+        "Pre-condition": "Search is accessible and a category filter other than All is available.",
+        "Dependencies": "Keyword search and available category filters.",
+        "Test Steps": "1. Search for library with All selected.\n2. Record the result types.\n3. Choose and record another available category.\n4. Submit or apply the filter.\n5. Confirm completion and inspect the result types.",
+        "Test Data": "library, All and one recorded available category.",
+        "Expected Results": "Results correspond to the selected category and keyword, or a clear no-results state is shown. The selected category is retained.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC19SearchCategoryFilterTest",
+      "presentation": "# TC19 Verify search category filtering\n\n**Purpose**\n\nCheck whether changing the search category updates the results appropriately.\n\n**Preconditions and test data**\n\nSearch is accessible and a category filter other than All is available. library, All and one recorded available category.\n\n**Demonstration steps**\n\n1. Search for library with All selected.\n2. Record the result types.\n3. Choose and record another available category.\n4. Submit or apply the filter.\n5. Confirm completion and inspect the result types.\n\n**Expected result**\n\nResults correspond to the selected category and keyword, or a clear no-results state is shown. The selected category is retained.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional filter test. Mark Blocked if no additional category exists or completion cannot be confirmed.\n",
+      "suites": [
+        "TSU03"
+      ]
+    },
+    {
+      "id": "TC20",
+      "scenario": "TS07 (Undergraduate Program Search)",
+      "title": "Verify undergraduate program search for Amharic",
+      "fields": {
+        "Test Case ID": "TC20",
+        "Test Scenario": "TS07 (Undergraduate Program Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Programs A to Z",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify undergraduate program search for Amharic",
+        "Description/Summary of Test": "Check one combination of a program-level filter and a keyword search.",
+        "Pre-condition": "Programs A to Z is accessible, and its program-type filter, search field, and search control are available.",
+        "Dependencies": "No dependency on another test case. Requires the program-directory controls; matching results are assessed by this case.",
+        "Test Steps": "1. Open https://www.aau.edu.et/A-to-Z_listing with no previous search or letter filter applied.\n2. Select Undergraduate.\n3. Clear the keyword field and enter Amharic.\n4. Click the search icon and wait for the list to finish updating.\n5. Record a matching program name and its displayed type. Capture the selected filter, keyword, and result.",
+        "Test Data": "Program type: Undergraduate. Keyword: Amharic.",
+        "Expected Results": "The results include at least one program matching Amharic and identified as Undergraduate or UG.",
+        "Post-Condition": "Record the selected filter, keyword, matching program, displayed type and screenshots. Save the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC20UndergraduateAmharicSearchTest",
+      "presentation": "# TC20 Verify undergraduate program search for Amharic\n\n**Purpose**\n\nCheck one combination of a program-level filter and a keyword search.\n\n**Preconditions and test data**\n\nPrograms A to Z is accessible, and its program-type filter, search field, and search control are available. Program type: Undergraduate. Keyword: Amharic.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/A-to-Z_listing with no previous search or letter filter applied.\n2. Select Undergraduate.\n3. Clear the keyword field and enter Amharic.\n4. Click the search icon and wait for the list to finish updating.\n5. Record a matching program name and its displayed type. Capture the selected filter, keyword, and result.\n\n**Expected result**\n\nThe results include at least one program matching Amharic and identified as Undergraduate or UG.\n\n**Evidence and limitations**\n\nRecord the selected filter, keyword, matching program, displayed type and screenshots. Save the execution log. Positive functional filter and search testing. Check the selected filter and keyword combination. Program details are assessed separately in TC23.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC21",
+      "scenario": "TS07 (Undergraduate Program Search)",
+      "title": "Verify the Undergraduate filter without a keyword",
+      "fields": {
+        "Test Case ID": "TC21",
+        "Test Scenario": "TS07 (Undergraduate Program Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Programs A to Z",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify the Undergraduate filter without a keyword",
+        "Description/Summary of Test": "Check the program level returned by the Undergraduate filter.",
+        "Pre-condition": "Programs A to Z and its program-level filter are accessible.",
+        "Dependencies": "Undergraduate filter and results.",
+        "Test Steps": "1. Open Programs A to Z.\n2. Clear keyword and letter filters.\n3. Select Undergraduate.\n4. Apply the filter if required.\n5. Inspect the displayed program types.",
+        "Test Data": "Undergraduate, empty keyword.",
+        "Expected Results": "The returned programs are identified as Undergraduate or UG. If no records are available, the interface explains that state.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC21UndergraduateFilterWithoutKeywordTest",
+      "presentation": "# TC21 Verify the Undergraduate filter without a keyword\n\n**Purpose**\n\nCheck the program level returned by the Undergraduate filter.\n\n**Preconditions and test data**\n\nPrograms A to Z and its program-level filter are accessible. Undergraduate, empty keyword.\n\n**Demonstration steps**\n\n1. Open Programs A to Z.\n2. Clear keyword and letter filters.\n3. Select Undergraduate.\n4. Apply the filter if required.\n5. Inspect the displayed program types.\n\n**Expected result**\n\nThe returned programs are identified as Undergraduate or UG. If no records are available, the interface explains that state.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Positive filter testing. Record the number and types of inspected entries.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC22",
+      "scenario": "TS07 (Undergraduate Program Search)",
+      "title": "Verify an unmatched undergraduate program search",
+      "fields": {
+        "Test Case ID": "TC22",
+        "Test Scenario": "TS07 (Undergraduate Program Search)",
+        "Test Priority": "P3 - Secondary usability",
+        "Name of the Module": "Programs A to Z",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify an unmatched undergraduate program search",
+        "Description/Summary of Test": "Check the result when an unmatched keyword is used with the Undergraduate filter.",
+        "Pre-condition": "The program search is accessible.",
+        "Dependencies": "Program-level filter and keyword search.",
+        "Test Steps": "1. Open Programs A to Z.\n2. Select Undergraduate.\n3. Enter the unmatched keyword.\n4. Submit the search.\n5. Confirm completion and inspect feedback.",
+        "Test Data": "Undergraduate and zzqaunmatched20261126.",
+        "Expected Results": "A completed search with no matches displays a clear empty-result state and keeps the Undergraduate filter selected.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC22UnmatchedUndergraduateProgramSearchTest",
+      "presentation": "# TC22 Verify an unmatched undergraduate program search\n\n**Purpose**\n\nCheck the result when an unmatched keyword is used with the Undergraduate filter.\n\n**Preconditions and test data**\n\nThe program search is accessible. Undergraduate and zzqaunmatched20261126.\n\n**Demonstration steps**\n\n1. Open Programs A to Z.\n2. Select Undergraduate.\n3. Enter the unmatched keyword.\n4. Submit the search.\n5. Confirm completion and inspect feedback.\n\n**Expected result**\n\nA completed search with no matches displays a clear empty-result state and keeps the Undergraduate filter selected.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Negative search test. Mark Blocked if completion cannot be confirmed.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC23",
+      "scenario": "TS07 (Undergraduate Program Search)",
+      "title": "Verify access to program details",
+      "fields": {
+        "Test Case ID": "TC23",
+        "Test Scenario": "TS07 (Undergraduate Program Search)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Programs A to Z",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify access to program details",
+        "Description/Summary of Test": "Check whether the details of a selected undergraduate program can be viewed.",
+        "Pre-condition": "A matching program and a details control are available.",
+        "Dependencies": "Program search and details control.",
+        "Test Steps": "1. Open Programs A to Z.\n2. Select Undergraduate and search for Amharic.\n3. Record the matching program.\n4. Open its details.\n5. Inspect the displayed information.",
+        "Test Data": "Undergraduate and Amharic.",
+        "Expected Results": "The displayed details correspond to the selected program and are readable.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC23OpenProgramDetailsTest",
+      "presentation": "# TC23 Verify access to program details\n\n**Purpose**\n\nCheck whether the details of a selected undergraduate program can be viewed.\n\n**Preconditions and test data**\n\nA matching program and a details control are available. Undergraduate and Amharic.\n\n**Demonstration steps**\n\n1. Open Programs A to Z.\n2. Select Undergraduate and search for Amharic.\n3. Record the matching program.\n4. Open its details.\n5. Inspect the displayed information.\n\n**Expected result**\n\nThe displayed details correspond to the selected program and are readable.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Record a limitation if the details control is not offered; do not assume the feature exists.\n",
+      "suites": [
+        "TSU04"
+      ]
+    },
+    {
+      "id": "TC24",
+      "scenario": "TS08 (Announcement Pagination Using the Mouse)",
+      "title": "Verify mouse navigation to announcements page 2",
+      "fields": {
+        "Test Case ID": "TC24",
+        "Test Scenario": "TS08 (Announcement Pagination Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Announcements pagination",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify mouse navigation to announcements page 2",
+        "Description/Summary of Test": "Check that the requested second page changes the announcement list and provides Previous.",
+        "Pre-condition": "Announcements is accessible, All Announcements is selected, and the listing has at least two pages.",
+        "Dependencies": "No dependency on another test case. Requires announcement entries and a page 2 pagination control.",
+        "Test Steps": "1. Open https://www.aau.edu.et/announcements and select All Announcements.\n2. Ensure page 1 is selected. Record its displayed announcement titles and capture evidence.\n3. Click 2 using the mouse without changing the announcement category.\n4. Wait for the list to finish updating, then compare the displayed entries with page 1.\n5. Confirm that page 2 is selected and Previous is available. Record the result and capture page 2 evidence.",
+        "Test Data": "Category: All Announcements. Starting page: 1. Requested page: 2. Input method: mouse.",
+        "Expected Results": "Page 2 displays a different set of announcement entries, is identified as the selected page, and makes Previous available.",
+        "Post-Condition": "Record the page numbers, announcement titles, selected category and screenshots. Save the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC24AnnouncementPageTwoMouseTest",
+      "presentation": "# TC24 Verify mouse navigation to announcements page 2\n\n**Purpose**\n\nCheck that the requested second page changes the announcement list and provides Previous.\n\n**Preconditions and test data**\n\nAnnouncements is accessible, All Announcements is selected, and the listing has at least two pages. Category: All Announcements. Starting page: 1. Requested page: 2. Input method: mouse.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/announcements and select All Announcements.\n2. Ensure page 1 is selected. Record its displayed announcement titles and capture evidence.\n3. Click 2 using the mouse without changing the announcement category.\n4. Wait for the list to finish updating, then compare the displayed entries with page 1.\n5. Confirm that page 2 is selected and Previous is available. Record the result and capture page 2 evidence.\n\n**Expected result**\n\nPage 2 displays a different set of announcement entries, is identified as the selected page, and makes Previous available.\n\n**Evidence and limitations**\n\nRecord the page numbers, announcement titles, selected category and screenshots. Save the execution log. Automated functional testing. Check the transition from page 1 to page 2. Previous is checked for availability; its navigation is tested in TC25. This case does not assess response time.\n",
+      "suites": [
+        "TSU05"
+      ]
+    },
+    {
+      "id": "TC25",
+      "scenario": "TS08 (Announcement Pagination Using the Mouse)",
+      "title": "Verify Previous pagination",
+      "fields": {
+        "Test Case ID": "TC25",
+        "Test Scenario": "TS08 (Announcement Pagination Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Announcements",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify Previous pagination",
+        "Description/Summary of Test": "Check whether Previous returns to the preceding announcements page.",
+        "Pre-condition": "At least two announcement pages are available.",
+        "Dependencies": "Previous pagination control.",
+        "Test Steps": "1. Open All Announcements.\n2. Record page 1 titles.\n3. Select page 2.\n4. Click Previous.\n5. Check the returned page number and compare titles.",
+        "Test Data": "All Announcements, pages 1 and 2.",
+        "Expected Results": "Previous returns to page 1 and shows its corresponding entries.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC25AnnouncementPreviousTest",
+      "presentation": "# TC25 Verify Previous pagination\n\n**Purpose**\n\nCheck whether Previous returns to the preceding announcements page.\n\n**Preconditions and test data**\n\nAt least two announcement pages are available. All Announcements, pages 1 and 2.\n\n**Demonstration steps**\n\n1. Open All Announcements.\n2. Record page 1 titles.\n3. Select page 2.\n4. Click Previous.\n5. Check the returned page number and compare titles.\n\n**Expected result**\n\nPrevious returns to page 1 and shows its corresponding entries.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional mouse navigation. Investigate changes to live content before declaring a mismatch.\n",
+      "suites": [
+        "TSU05"
+      ]
+    },
+    {
+      "id": "TC26",
+      "scenario": "TS08 (Announcement Pagination Using the Mouse)",
+      "title": "Verify Next pagination",
+      "fields": {
+        "Test Case ID": "TC26",
+        "Test Scenario": "TS08 (Announcement Pagination Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Announcements",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify Next pagination",
+        "Description/Summary of Test": "Check whether Next opens the following announcements page.",
+        "Pre-condition": "At least two announcement pages are available.",
+        "Dependencies": "Next pagination control.",
+        "Test Steps": "1. Open All Announcements on page 1.\n2. Record displayed titles.\n3. Click Next.\n4. Wait for the listing to update.\n5. Check the selected page and entries.",
+        "Test Data": "All Announcements and Next.",
+        "Expected Results": "Page 2 becomes selected and displays its corresponding announcement entries.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC26AnnouncementNextTest",
+      "presentation": "# TC26 Verify Next pagination\n\n**Purpose**\n\nCheck whether Next opens the following announcements page.\n\n**Preconditions and test data**\n\nAt least two announcement pages are available. All Announcements and Next.\n\n**Demonstration steps**\n\n1. Open All Announcements on page 1.\n2. Record displayed titles.\n3. Click Next.\n4. Wait for the listing to update.\n5. Check the selected page and entries.\n\n**Expected result**\n\nPage 2 becomes selected and displays its corresponding announcement entries.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Positive functional mouse navigation.\n",
+      "suites": [
+        "TSU05"
+      ]
+    },
+    {
+      "id": "TC27",
+      "scenario": "TS08 (Announcement Pagination Using the Mouse)",
+      "title": "Verify pagination at the last page",
+      "fields": {
+        "Test Case ID": "TC27",
+        "Test Scenario": "TS08 (Announcement Pagination Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Announcements",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify pagination at the last page",
+        "Description/Summary of Test": "Check the behaviour of navigation controls at the end of the listing.",
+        "Pre-condition": "The last page is reachable using available controls.",
+        "Dependencies": "Announcement pagination.",
+        "Test Steps": "1. Open All Announcements.\n2. Use the available control to reach the last page.\n3. Record the selected page.\n4. Check Next and Previous.",
+        "Test Data": "Last available announcements page.",
+        "Expected Results": "Next is disabled at the last page. Previous is available when an earlier page exists.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC27LastAnnouncementPageTest",
+      "presentation": "# TC27 Verify pagination at the last page\n\n**Purpose**\n\nCheck the behaviour of navigation controls at the end of the listing.\n\n**Preconditions and test data**\n\nThe last page is reachable using available controls. Last available announcements page.\n\n**Demonstration steps**\n\n1. Open All Announcements.\n2. Use the available control to reach the last page.\n3. Record the selected page.\n4. Check Next and Previous.\n\n**Expected result**\n\nNext is disabled at the last page. Previous is available when an earlier page exists.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Boundary test. Avoid excessive requests; mark Blocked if reaching the last page is impractical.\n",
+      "suites": [
+        "TSU05"
+      ]
+    },
+    {
+      "id": "TC28",
+      "scenario": "TS09 (Admission Policy PDF Access)",
+      "title": "Verify opening of the admission policy PDF",
+      "fields": {
+        "Test Case ID": "TC28",
+        "Test Scenario": "TS09 (Admission Policy PDF Access)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Documents catalogue",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify opening of the admission policy PDF",
+        "Description/Summary of Test": "Check the selected document link and the title and readability of the opened PDF cover.",
+        "Pre-condition": "The Documents catalogue is accessible, the named document entry can be identified, and the browser PDF viewer is available and enabled.",
+        "Dependencies": "No dependency on another test case. Requires the source catalogue and a PDF viewer; the PDF destination is assessed by this case.",
+        "Test Steps": "1. Open https://www.aau.edu.et/documents and locate Student Admissions Policy and Guideline.pdf, using its category if needed.\n2. Click DOWNLOAD for that specific document.\n3. Inspect the tab or PDF viewer that opens and wait for the cover to render.\n4. Check that the cover is readable and its title matches the selected document.\n5. Record the destination URL, displayed page count, any error, and evidence of the catalogue entry and PDF cover.",
+        "Test Data": "Student Admissions Policy and Guideline.pdf; its DOWNLOAD control.",
+        "Expected Results": "The selected document opens as a PDF with a readable cover and a title matching the catalogue entry.",
+        "Post-Condition": "Record the catalogue entry, destination URL and PDF cover screenshot. Close the PDF tab after the check.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC28AdmissionPolicyPdfOpenTest",
+      "presentation": "# TC28 Verify opening of the admission policy PDF\n\n**Purpose**\n\nCheck the selected document link and the title and readability of the opened PDF cover.\n\n**Preconditions and test data**\n\nThe Documents catalogue is accessible, the named document entry can be identified, and the browser PDF viewer is available and enabled. Student Admissions Policy and Guideline.pdf; its DOWNLOAD control.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/documents and locate Student Admissions Policy and Guideline.pdf, using its category if needed.\n2. Click DOWNLOAD for that specific document.\n3. Inspect the tab or PDF viewer that opens and wait for the cover to render.\n4. Check that the cover is readable and its title matches the selected document.\n5. Record the destination URL, displayed page count, any error, and evidence of the catalogue entry and PDF cover.\n\n**Expected result**\n\nThe selected document opens as a PDF with a readable cover and a title matching the catalogue entry.\n\n**Evidence and limitations**\n\nRecord the catalogue entry, destination URL and PDF cover screenshot. Close the PDF tab after the check. Hybrid testing: automate navigation and evidence capture, then review the visible PDF cover. This test does not review the full document.\n",
+      "suites": [
+        "TSU06"
+      ]
+    },
+    {
+      "id": "TC29",
+      "scenario": "TS09 (Admission Policy PDF Access)",
+      "title": "Verify saving and opening the admission policy PDF",
+      "fields": {
+        "Test Case ID": "TC29",
+        "Test Scenario": "TS09 (Admission Policy PDF Access)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Documents catalogue",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify saving and opening the admission policy PDF",
+        "Description/Summary of Test": "Check whether the selected PDF can be saved and opened locally.",
+        "Pre-condition": "The document, a PDF reader and sufficient storage are available.",
+        "Dependencies": "Public document and download control.",
+        "Test Steps": "1. Open Documents.\n2. Locate the admission policy PDF.\n3. Use the available download or Save control.\n4. Open the saved file.\n5. Check the cover title and file format.",
+        "Test Data": "Student Admissions Policy and Guideline.pdf.",
+        "Expected Results": "The saved file opens as a valid PDF and displays the title matching the selected document.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC29SaveAndOpenAdmissionPolicyPdfTest",
+      "presentation": "# TC29 Verify saving and opening the admission policy PDF\n\n**Purpose**\n\nCheck whether the selected PDF can be saved and opened locally.\n\n**Preconditions and test data**\n\nThe document, a PDF reader and sufficient storage are available. Student Admissions Policy and Guideline.pdf.\n\n**Demonstration steps**\n\n1. Open Documents.\n2. Locate the admission policy PDF.\n3. Use the available download or Save control.\n4. Open the saved file.\n5. Check the cover title and file format.\n\n**Expected result**\n\nThe saved file opens as a valid PDF and displays the title matching the selected document.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional download test. Record any limitation of the browser viewer.\n",
+      "suites": [
+        "TSU06"
+      ]
+    },
+    {
+      "id": "TC30",
+      "scenario": "TS09 (Admission Policy PDF Access)",
+      "title": "Verify PDF page navigation",
+      "fields": {
+        "Test Case ID": "TC30",
+        "Test Scenario": "TS09 (Admission Policy PDF Access)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Documents catalogue and PDF viewer",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify PDF page navigation",
+        "Description/Summary of Test": "Check whether the opened document allows movement between its pages.",
+        "Pre-condition": "The selected PDF opens and has at least two pages.",
+        "Dependencies": "PDF viewer and page navigation.",
+        "Test Steps": "1. Open the selected PDF.\n2. Inspect page 1.\n3. Navigate to page 2.\n4. Check that the page renders.\n5. Return to page 1.",
+        "Test Data": "PDF pages 1 and 2.",
+        "Expected Results": "Both pages render, and the viewer permits navigation between them.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC30AdmissionPolicyPdfPageNavigationTest",
+      "presentation": "# TC30 Verify PDF page navigation\n\n**Purpose**\n\nCheck whether the opened document allows movement between its pages.\n\n**Preconditions and test data**\n\nThe selected PDF opens and has at least two pages. PDF pages 1 and 2.\n\n**Demonstration steps**\n\n1. Open the selected PDF.\n2. Inspect page 1.\n3. Navigate to page 2.\n4. Check that the page renders.\n5. Return to page 1.\n\n**Expected result**\n\nBoth pages render, and the viewer permits navigation between them.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Hybrid functional and visual test. This checks document usability, not the accuracy of the full PDF or the browser viewer itself.\n",
+      "suites": [
+        "TSU06"
+      ]
+    },
+    {
+      "id": "TC31",
+      "scenario": "TS10 (News Article Access Using the Mouse)",
+      "title": "Verify mouse navigation from News to the workshop article",
+      "fields": {
+        "Test Case ID": "TC31",
+        "Test Scenario": "TS10 (News Article Access Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "News listing and article page",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify mouse navigation from News to the workshop article",
+        "Description/Summary of Test": "Check the route from the selected news item to its matching article.",
+        "Pre-condition": "The News listing is accessible, and the workshop article listed in Test Data can be identified in the listing.",
+        "Dependencies": "No dependency on another test case. Requires the News listing and the identifiable workshop article; article delivery is assessed by this case.",
+        "Test Steps": "1. Open https://www.aau.edu.et/news.\n2. Locate the workshop article by its exact title and displayed date, using listing pagination if needed.\n3. Record the selected title and source-page URL.\n4. Click the item's card or title using the mouse and wait for the destination to load.\n5. Compare the article title with the workshop article and check for readable article text. Record the destination URL and capture the source and destination.",
+        "Test Data": "Addis Ababa University and Martin Luther University Open International Workshop on Just Transitions and Climate Governance. Displayed date: 27 November 2026.",
+        "Expected Results": "Selecting the workshop article from News opens its matching article with the corresponding title and readable body text.",
+        "Post-Condition": "Record the selected news entry and its destination. If the article cannot be located, record the pages inspected and the reason. Save screenshots and the execution log.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC31WorkshopNewsArticleMouseTest",
+      "presentation": "# TC31 Verify mouse navigation from News to the workshop article\n\n**Purpose**\n\nCheck the route from the selected news item to its matching article.\n\n**Preconditions and test data**\n\nThe News listing is accessible, and the workshop article listed in Test Data can be identified in the listing. Addis Ababa University and Martin Luther University Open International Workshop on Just Transitions and Climate Governance. Displayed date: 27 November 2026.\n\n**Demonstration steps**\n\n1. Open https://www.aau.edu.et/news.\n2. Locate the workshop article by its exact title and displayed date, using listing pagination if needed.\n3. Record the selected title and source-page URL.\n4. Click the item's card or title using the mouse and wait for the destination to load.\n5. Compare the article title with the workshop article and check for readable article text. Record the destination URL and capture the source and destination.\n\n**Expected result**\n\nSelecting the workshop article from News opens its matching article with the corresponding title and readable body text.\n\n**Evidence and limitations**\n\nRecord the selected news entry and its destination. If the article cannot be located, record the pages inspected and the reason. Save screenshots and the execution log. Functional navigation testing using the selected workshop article. If the sample is not available, mark the case Blocked. Avoid excessive requests. Other news items are checked separately in TC32.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC32",
+      "scenario": "TS10 (News Article Access Using the Mouse)",
+      "title": "Verify opening an available news article",
+      "fields": {
+        "Test Case ID": "TC32",
+        "Test Scenario": "TS10 (News Article Access Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "News listing",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify opening an available news article",
+        "Description/Summary of Test": "Check whether an available news item opens its matching article.",
+        "Pre-condition": "At least one news item other than the workshop article dated 27 November 2026 is displayed.",
+        "Dependencies": "News listing and article link.",
+        "Test Steps": "1. Open News.\n2. Select and record an available item and its date.\n3. Click its card or title using the mouse.\n4. Wait for the destination.\n5. Check the article title and readable body text.",
+        "Test Data": "One recorded available news item other than the workshop article dated 27 November 2026.",
+        "Expected Results": "The selected item opens the matching article with readable text.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC32OpenAvailableNewsArticleTest",
+      "presentation": "# TC32 Verify opening an available news article\n\n**Purpose**\n\nCheck whether an available news item opens its matching article.\n\n**Preconditions and test data**\n\nAt least one news item other than the workshop article dated 27 November 2026 is displayed. One recorded available news item other than the workshop article dated 27 November 2026.\n\n**Demonstration steps**\n\n1. Open News.\n2. Select and record an available item and its date.\n3. Click its card or title using the mouse.\n4. Wait for the destination.\n5. Check the article title and readable body text.\n\n**Expected result**\n\nThe selected item opens the matching article with readable text.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Positive navigation test using a separate sample.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC33",
+      "scenario": "TS10 (News Article Access Using the Mouse)",
+      "title": "Verify returning to the News listing",
+      "fields": {
+        "Test Case ID": "TC33",
+        "Test Scenario": "TS10 (News Article Access Using the Mouse)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "News listing and article page",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify returning to the News listing",
+        "Description/Summary of Test": "Check whether the visitor can return to News after opening an article.",
+        "Pre-condition": "An article can be opened from News.",
+        "Dependencies": "News listing, article and browser navigation.",
+        "Test Steps": "1. Open News.\n2. Record the listing URL.\n3. Open an available article.\n4. Use browser Back, or return to the source tab if the article opened a new tab.\n5. Check that the listing is usable.",
+        "Test Data": "One available news article and normal browser navigation.",
+        "Expected Results": "The visitor can return to the News listing and continue browsing.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC33ReturnToNewsListingTest",
+      "presentation": "# TC33 Verify returning to the News listing\n\n**Purpose**\n\nCheck whether the visitor can return to News after opening an article.\n\n**Preconditions and test data**\n\nAn article can be opened from News. One available news article and normal browser navigation.\n\n**Demonstration steps**\n\n1. Open News.\n2. Record the listing URL.\n3. Open an available article.\n4. Use browser Back, or return to the source tab if the article opened a new tab.\n5. Check that the listing is usable.\n\n**Expected result**\n\nThe visitor can return to the News listing and continue browsing.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional navigation testing. Record the navigation method.\n",
+      "suites": [
+        "TSU02"
+      ]
+    },
+    {
+      "id": "TC34",
+      "scenario": "TS11 (Homepage and Navigation Functionality)",
+      "title": "Verify homepage loading",
+      "fields": {
+        "Test Case ID": "TC34",
+        "Test Scenario": "TS11 (Homepage and Navigation Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Homepage",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify homepage loading",
+        "Description/Summary of Test": "Check whether the main homepage components are displayed.",
+        "Pre-condition": "Chrome and internet access are available.",
+        "Dependencies": "AAU homepage.",
+        "Test Steps": "1. Open the AAU homepage.\n2. Wait for the main content.\n3. Inspect header, navigation, main content, images, banners if present, and footer.",
+        "Test Data": "https://www.aau.edu.et/.",
+        "Expected Results": "The page opens without a page-level error and its expected main components are visible and usable.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC34HomepageLoadingTest",
+      "presentation": "# TC34 Verify homepage loading\n\n**Purpose**\n\nCheck whether the main homepage components are displayed.\n\n**Preconditions and test data**\n\nChrome and internet access are available. https://www.aau.edu.et/.\n\n**Demonstration steps**\n\n1. Open the AAU homepage.\n2. Wait for the main content.\n3. Inspect header, navigation, main content, images, banners if present, and footer.\n\n**Expected result**\n\nThe page opens without a page-level error and its expected main components are visible and usable.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional and visual testing. Performance is measured separately.\n",
+      "suites": [
+        "TSU07"
+      ]
+    },
+    {
+      "id": "TC35",
+      "scenario": "TS11 (Homepage and Navigation Functionality)",
+      "title": "Verify selected header links",
+      "fields": {
+        "Test Case ID": "TC35",
+        "Test Scenario": "TS11 (Homepage and Navigation Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Header navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify selected header links",
+        "Description/Summary of Test": "Check whether selected header links open their intended pages.",
+        "Pre-condition": "The homepage header is available.",
+        "Dependencies": "Header navigation menus.",
+        "Test Steps": "1. Open the homepage.\n2. Choose and record two available internal header links.\n3. Open each link separately.\n4. Compare the destination title and URL with the link purpose.",
+        "Test Data": "Two recorded internal header links.",
+        "Expected Results": "Both links open their intended pages without a navigation error.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC35HeaderNavigationTest",
+      "presentation": "# TC35 Verify selected header links\n\n**Purpose**\n\nCheck whether selected header links open their intended pages.\n\n**Preconditions and test data**\n\nThe homepage header is available. Two recorded internal header links.\n\n**Demonstration steps**\n\n1. Open the homepage.\n2. Choose and record two available internal header links.\n3. Open each link separately.\n4. Compare the destination title and URL with the link purpose.\n\n**Expected result**\n\nBoth links open their intended pages without a navigation error.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Automated navigation. Record each link outcome separately.\n",
+      "suites": [
+        "TSU07"
+      ]
+    },
+    {
+      "id": "TC36",
+      "scenario": "TS11 (Homepage and Navigation Functionality)",
+      "title": "Verify selected footer links",
+      "fields": {
+        "Test Case ID": "TC36",
+        "Test Scenario": "TS11 (Homepage and Navigation Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Footer navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify selected footer links",
+        "Description/Summary of Test": "Check whether selected footer links open the correct pages.",
+        "Pre-condition": "The homepage footer is available.",
+        "Dependencies": "Footer links.",
+        "Test Steps": "1. Open the homepage.\n2. Scroll to the footer.\n3. Choose and record two internal links other than Emergency Services.\n4. Open each separately and inspect its destination.",
+        "Test Data": "Two recorded internal footer links.",
+        "Expected Results": "Both links open their corresponding pages without a navigation error.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC36FooterNavigationTest",
+      "presentation": "# TC36 Verify selected footer links\n\n**Purpose**\n\nCheck whether selected footer links open the correct pages.\n\n**Preconditions and test data**\n\nThe homepage footer is available. Two recorded internal footer links.\n\n**Demonstration steps**\n\n1. Open the homepage.\n2. Scroll to the footer.\n3. Choose and record two internal links other than Emergency Services.\n4. Open each separately and inspect its destination.\n\n**Expected result**\n\nBoth links open their corresponding pages without a navigation error.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Functional navigation test. Record outcomes separately.\n",
+      "suites": [
+        "TSU07"
+      ]
+    },
+    {
+      "id": "TC37",
+      "scenario": "TS11 (Homepage and Navigation Functionality)",
+      "title": "Verify an external website link",
+      "fields": {
+        "Test Case ID": "TC37",
+        "Test Scenario": "TS11 (Homepage and Navigation Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "External navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify an external website link",
+        "Description/Summary of Test": "Check whether an official external link opens its intended destination.",
+        "Pre-condition": "An official public external link is available.",
+        "Dependencies": "Selected external link and destination availability.",
+        "Test Steps": "1. Open the AAU website.\n2. Choose and record an official external link.\n3. Click it.\n4. Check the destination website and URL.\n5. Record any error.",
+        "Test Data": "One recorded official external link.",
+        "Expected Results": "The link directs the visitor to the intended external destination without incorrect redirection.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC37ExternalWebsiteLinkTest",
+      "presentation": "# TC37 Verify an external website link\n\n**Purpose**\n\nCheck whether an official external link opens its intended destination.\n\n**Preconditions and test data**\n\nAn official public external link is available. One recorded official external link.\n\n**Demonstration steps**\n\n1. Open the AAU website.\n2. Choose and record an official external link.\n3. Click it.\n4. Check the destination website and URL.\n5. Record any error.\n\n**Expected result**\n\nThe link directs the visitor to the intended external destination without incorrect redirection.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. An external service outage is not automatically an AAU defect; investigate the cause.\n",
+      "suites": [
+        "TSU07"
+      ]
+    },
+    {
+      "id": "TC38",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify login with valid credentials",
+      "fields": {
+        "Test Case ID": "TC38",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify login with valid credentials",
+        "Description/Summary of Test": "Check whether an authorized test user can log in successfully.",
+        "Pre-condition": "The portal login page, approved test account and permission are available.",
+        "Dependencies": "Authorized test credentials.",
+        "Test Steps": "1. Open the login page.\n2. Enter approved credentials.\n3. Select Login.\n4. Check the resulting authentication state and permitted account page.",
+        "Test Data": "Valid authorized test account credentials, stored securely outside the report.",
+        "Expected Results": "The authorized user is authenticated and directed to the appropriate account page.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC38ValidLoginTest",
+      "presentation": "# TC38 Verify login with valid credentials\n\n**Purpose**\n\nCheck whether an authorized test user can log in successfully.\n\n**Preconditions and test data**\n\nThe portal login page, approved test account and permission are available. Valid authorized test account credentials, stored securely outside the report.\n\n**Demonstration steps**\n\n1. Open the login page.\n2. Enter approved credentials.\n3. Select Login.\n4. Check the resulting authentication state and permitted account page.\n\n**Expected result**\n\nThe authorized user is authenticated and directed to the appropriate account page.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Positive functional testing. Do not capture credentials or personal information. Log out after the check.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC39",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify login with an incorrect password",
+      "fields": {
+        "Test Case ID": "TC39",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify login with an incorrect password",
+        "Description/Summary of Test": "Check rejection of an incorrect password for the approved test account.",
+        "Pre-condition": "A designated test account and permission for one negative check are available.",
+        "Dependencies": "Authorized negative login test.",
+        "Test Steps": "1. Open the login page.\n2. Enter the approved test username and one incorrect test password.\n3. Submit once.\n4. Check the response.",
+        "Test Data": "Approved test username and one incorrect test password.",
+        "Expected Results": "Login is rejected with understandable feedback and the user remains unauthenticated.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC39IncorrectPasswordLoginTest",
+      "presentation": "# TC39 Verify login with an incorrect password\n\n**Purpose**\n\nCheck rejection of an incorrect password for the approved test account.\n\n**Preconditions and test data**\n\nA designated test account and permission for one negative check are available. Approved test username and one incorrect test password.\n\n**Demonstration steps**\n\n1. Open the login page.\n2. Enter the approved test username and one incorrect test password.\n3. Submit once.\n4. Check the response.\n\n**Expected result**\n\nLogin is rejected with understandable feedback and the user remains unauthenticated.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Negative test. Do not try other users' accounts or repeat password attempts.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC40",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify an empty username",
+      "fields": {
+        "Test Case ID": "TC40",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify an empty username",
+        "Description/Summary of Test": "Check the validation of a missing username.",
+        "Pre-condition": "The login form is accessible.",
+        "Dependencies": "Username and password fields.",
+        "Test Steps": "1. Open the login form.\n2. Leave username empty.\n3. Enter non-secret sample text in the password field.\n4. Check client-side validation, or submit only in an authorized test environment.",
+        "Test Data": "Empty username and non-secret sample password.",
+        "Expected Results": "A missing username is identified and authentication does not occur.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC40EmptyUsernameValidationTest",
+      "presentation": "# TC40 Verify an empty username\n\n**Purpose**\n\nCheck the validation of a missing username.\n\n**Preconditions and test data**\n\nThe login form is accessible. Empty username and non-secret sample password.\n\n**Demonstration steps**\n\n1. Open the login form.\n2. Leave username empty.\n3. Enter non-secret sample text in the password field.\n4. Check client-side validation, or submit only in an authorized test environment.\n\n**Expected result**\n\nA missing username is identified and authentication does not occur.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Negative input validation. If reliable evaluation requires unavailable authorization, mark Blocked. Clear fields afterward.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC41",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify an empty password",
+      "fields": {
+        "Test Case ID": "TC41",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify an empty password",
+        "Description/Summary of Test": "Check the validation of a missing password.",
+        "Pre-condition": "The login form is accessible.",
+        "Dependencies": "Username and password fields.",
+        "Test Steps": "1. Open the login form.\n2. Enter a permitted test username.\n3. Leave password empty.\n4. Check client-side validation, or submit only in an authorized test environment.",
+        "Test Data": "Approved test username and empty password.",
+        "Expected Results": "A missing password is identified and authentication does not occur.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC41EmptyPasswordValidationTest",
+      "presentation": "# TC41 Verify an empty password\n\n**Purpose**\n\nCheck the validation of a missing password.\n\n**Preconditions and test data**\n\nThe login form is accessible. Approved test username and empty password.\n\n**Demonstration steps**\n\n1. Open the login form.\n2. Enter a permitted test username.\n3. Leave password empty.\n4. Check client-side validation, or submit only in an authorized test environment.\n\n**Expected result**\n\nA missing password is identified and authentication does not occur.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Negative input validation. Mark Blocked if the required authorized check is unavailable. Clear fields afterward.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC42",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify both login fields empty",
+      "fields": {
+        "Test Case ID": "TC42",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify both login fields empty",
+        "Description/Summary of Test": "Check how the login form handles missing credentials.",
+        "Pre-condition": "The login form is available.",
+        "Dependencies": "Login form validation.",
+        "Test Steps": "1. Open the login form.\n2. Clear both fields.\n3. Check required-field validation, or select Login only in an authorized test environment.",
+        "Test Data": "Empty username and password.",
+        "Expected Results": "Missing required credentials are identified, and the user remains unauthenticated.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC42EmptyCredentialsValidationTest",
+      "presentation": "# TC42 Verify both login fields empty\n\n**Purpose**\n\nCheck how the login form handles missing credentials.\n\n**Preconditions and test data**\n\nThe login form is available. Empty username and password.\n\n**Demonstration steps**\n\n1. Open the login form.\n2. Clear both fields.\n3. Check required-field validation, or select Login only in an authorized test environment.\n\n**Expected result**\n\nMissing required credentials are identified, and the user remains unauthenticated.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Negative and empty-input testing. Mark Blocked if the required authorized check is unavailable.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC43",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify password masking",
+      "fields": {
+        "Test Case ID": "TC43",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Portal login",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify password masking",
+        "Description/Summary of Test": "Check how characters are displayed in the password field.",
+        "Pre-condition": "The password field is available.",
+        "Dependencies": "Password input and visibility control if provided.",
+        "Test Steps": "1. Open the login form.\n2. Enter non-secret sample text.\n3. Check that characters are masked by default.\n4. If a visibility control is offered, check that it shows and hides the sample text.\n5. Clear the field.",
+        "Test Data": "Non-secret sample password text.",
+        "Expected Results": "Password characters are hidden by default. An offered visibility control works as indicated.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC43PasswordMaskingTest",
+      "presentation": "# TC43 Verify password masking\n\n**Purpose**\n\nCheck how characters are displayed in the password field.\n\n**Preconditions and test data**\n\nThe password field is available. Non-secret sample password text.\n\n**Demonstration steps**\n\n1. Open the login form.\n2. Enter non-secret sample text.\n3. Check that characters are masked by default.\n4. If a visibility control is offered, check that it shows and hides the sample text.\n5. Clear the field.\n\n**Expected result**\n\nPassword characters are hidden by default. An offered visibility control works as indicated.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Interface testing. No login submission is needed.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC44",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify successful logout",
+      "fields": {
+        "Test Case ID": "TC44",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Portal logout",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify successful logout",
+        "Description/Summary of Test": "Check whether an authorized user can log out.",
+        "Pre-condition": "Approved test account, permission and logout control are available.",
+        "Dependencies": "Authorized login and logout.",
+        "Test Steps": "1. Log in using the approved test account.\n2. Locate Logout.\n3. Select it.\n4. Check the resulting page and authentication state.",
+        "Test Data": "Authorized test account and Logout.",
+        "Expected Results": "The user is logged out and returned to an appropriate public or login page.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC44LogoutTest",
+      "presentation": "# TC44 Verify successful logout\n\n**Purpose**\n\nCheck whether an authorized user can log out.\n\n**Preconditions and test data**\n\nApproved test account, permission and logout control are available. Authorized test account and Logout.\n\n**Demonstration steps**\n\n1. Log in using the approved test account.\n2. Locate Logout.\n3. Select it.\n4. Check the resulting page and authentication state.\n\n**Expected result**\n\nThe user is logged out and returned to an appropriate public or login page.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Positive functional testing. Keep personal details out of evidence.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC45",
+      "scenario": "TS12 (Login and Logout Functionality)",
+      "title": "Verify session termination after logout",
+      "fields": {
+        "Test Case ID": "TC45",
+        "Test Scenario": "TS12 (Login and Logout Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Portal session management",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify session termination after logout",
+        "Description/Summary of Test": "Check that an authorized account session ends after logout.",
+        "Pre-condition": "Authorized test account and permitted account page are available.",
+        "Dependencies": "Login, logout and session management.",
+        "Test Steps": "1. Log in using the approved test account.\n2. Open a permitted account page.\n3. Log out.\n4. Return to the same page using normal browser navigation and refresh.\n5. Check whether sign-in is required.",
+        "Test Data": "Authorized test account and its permitted account page.",
+        "Expected Results": "After logout and refresh, the protected page requires authentication and does not display account information.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC45SessionTerminationAfterLogoutTest",
+      "presentation": "# TC45 Verify session termination after logout\n\n**Purpose**\n\nCheck that an authorized account session ends after logout.\n\n**Preconditions and test data**\n\nAuthorized test account and permitted account page are available. Authorized test account and its permitted account page.\n\n**Demonstration steps**\n\n1. Log in using the approved test account.\n2. Open a permitted account page.\n3. Log out.\n4. Return to the same page using normal browser navigation and refresh.\n5. Check whether sign-in is required.\n\n**Expected result**\n\nAfter logout and refresh, the protected page requires authentication and does not display account information.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Normal functional check of the approved account only. No access-control bypass or unauthorized account testing.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC46",
+      "scenario": "TS13 (Password Recovery Functionality)",
+      "title": "Verify password recovery navigation",
+      "fields": {
+        "Test Case ID": "TC46",
+        "Test Scenario": "TS13 (Password Recovery Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Password recovery",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify password recovery navigation",
+        "Description/Summary of Test": "Check whether an offered recovery option opens the correct interface.",
+        "Pre-condition": "The portal login page and a recovery option are available.",
+        "Dependencies": "Password recovery control.",
+        "Test Steps": "1. Open the login page.\n2. Locate the offered recovery option.\n3. Select it.\n4. Inspect the displayed recovery interface and instructions.",
+        "Test Data": "Password recovery control if available.",
+        "Expected Results": "The recovery control opens the corresponding interface and displays understandable instructions.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC46PasswordRecoveryNavigationTest",
+      "presentation": "# TC46 Verify password recovery navigation\n\n**Purpose**\n\nCheck whether an offered recovery option opens the correct interface.\n\n**Preconditions and test data**\n\nThe portal login page and a recovery option are available. Password recovery control if available.\n\n**Demonstration steps**\n\n1. Open the login page.\n2. Locate the offered recovery option.\n3. Select it.\n4. Inspect the displayed recovery interface and instructions.\n\n**Expected result**\n\nThe recovery control opens the corresponding interface and displays understandable instructions.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. If the feature is not offered, record the limitation. Do not assume it exists.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC47",
+      "scenario": "TS13 (Password Recovery Functionality)",
+      "title": "Verify recovery with empty input",
+      "fields": {
+        "Test Case ID": "TC47",
+        "Test Scenario": "TS13 (Password Recovery Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Password recovery",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify recovery with empty input",
+        "Description/Summary of Test": "Check validation when required recovery information is missing.",
+        "Pre-condition": "A recovery form is available.",
+        "Dependencies": "Required recovery field and client-side validation.",
+        "Test Steps": "1. Open the recovery form.\n2. Leave the required field empty.\n3. Check local validation, or submit only in an authorized test environment.",
+        "Test Data": "Empty required input.",
+        "Expected Results": "The missing information is identified and recovery is not initiated.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC47EmptyRecoveryInputValidationTest",
+      "presentation": "# TC47 Verify recovery with empty input\n\n**Purpose**\n\nCheck validation when required recovery information is missing.\n\n**Preconditions and test data**\n\nA recovery form is available. Empty required input.\n\n**Demonstration steps**\n\n1. Open the recovery form.\n2. Leave the required field empty.\n3. Check local validation, or submit only in an authorized test environment.\n\n**Expected result**\n\nThe missing information is identified and recovery is not initiated.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Negative input test. Block if reliable evaluation requires an unavailable authorized environment.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC48",
+      "scenario": "TS13 (Password Recovery Functionality)",
+      "title": "Verify invalid recovery email format",
+      "fields": {
+        "Test Case ID": "TC48",
+        "Test Scenario": "TS13 (Password Recovery Functionality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Password recovery",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify invalid recovery email format",
+        "Description/Summary of Test": "Check the handling of an incorrectly formatted email address.",
+        "Pre-condition": "A recovery form with an email field is available.",
+        "Dependencies": "Email format validation.",
+        "Test Steps": "1. Open the recovery form.\n2. Enter invalid-email.\n3. Check local validation or use an authorized test environment.\n4. Record the feedback and clear the field.",
+        "Test Data": "invalid-email.",
+        "Expected Results": "The incorrect email format is rejected with appropriate feedback.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC48InvalidRecoveryEmailValidationTest",
+      "presentation": "# TC48 Verify invalid recovery email format\n\n**Purpose**\n\nCheck the handling of an incorrectly formatted email address.\n\n**Preconditions and test data**\n\nA recovery form with an email field is available. invalid-email.\n\n**Demonstration steps**\n\n1. Open the recovery form.\n2. Enter invalid-email.\n3. Check local validation or use an authorized test environment.\n4. Record the feedback and clear the field.\n\n**Expected result**\n\nThe incorrect email format is rejected with appropriate feedback.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Negative input test. Do not request recovery for anyone else's account.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC49",
+      "scenario": "TS13 (Password Recovery Functionality)",
+      "title": "Verify authorized password recovery",
+      "fields": {
+        "Test Case ID": "TC49",
+        "Test Scenario": "TS13 (Password Recovery Functionality)",
+        "Test Priority": "P1 - Urgent",
+        "Name of the Module": "Password recovery",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify authorized password recovery",
+        "Description/Summary of Test": "Check whether the supported recovery process works for an approved test account.",
+        "Pre-condition": "An authorized test account, approved recovery channel and permission to reset its password are available.",
+        "Dependencies": "Supported recovery feature and approved account access.",
+        "Test Steps": "1. Open the recovery interface.\n2. Enter approved test account information.\n3. Follow the permitted recovery instructions.\n4. Check that the authorized test user can sign in afterward.",
+        "Test Data": "Approved test account and recovery channel.",
+        "Expected Results": "The supported recovery process completes and the test user regains access.",
+        "Post-Condition": "Record the outcome without sensitive information; clear inputs or log out as applicable.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC49AuthorizedPasswordRecoveryTest",
+      "presentation": "# TC49 Verify authorized password recovery\n\n**Purpose**\n\nCheck whether the supported recovery process works for an approved test account.\n\n**Preconditions and test data**\n\nAn authorized test account, approved recovery channel and permission to reset its password are available. Approved test account and recovery channel.\n\n**Demonstration steps**\n\n1. Open the recovery interface.\n2. Enter approved test account information.\n3. Follow the permitted recovery instructions.\n4. Check that the authorized test user can sign in afterward.\n\n**Expected result**\n\nThe supported recovery process completes and the test user regains access.\n\n**Evidence and limitations**\n\nRecord the outcome without sensitive information; clear inputs or log out as applicable. Positive functional testing. Do not record passwords, codes or recovery links. Mark Blocked if permission or account is unavailable.\n",
+      "suites": [
+        "TSU08"
+      ]
+    },
+    {
+      "id": "TC50",
+      "scenario": "TS14 (Form Input Validation)",
+      "title": "Verify valid input format",
+      "fields": {
+        "Test Case ID": "TC50",
+        "Test Scenario": "TS14 (Form Input Validation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Selected website forms",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify valid input format",
+        "Description/Summary of Test": "Check whether fields accept correctly formatted test values.",
+        "Pre-condition": "A public form with identifiable requirements is available.",
+        "Dependencies": "Selected fields and local validation.",
+        "Test Steps": "1. Select and record the form and its field requirements.\n2. Enter non-personal correctly formatted values.\n3. Check local validation feedback.\n4. Clear the fields without submission.",
+        "Test Data": "Recorded dummy values appropriate to the selected fields.",
+        "Expected Results": "Correctly formatted values are accepted without incorrect validation feedback.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC50ValidPublicFormInputTest",
+      "presentation": "# TC50 Verify valid input format\n\n**Purpose**\n\nCheck whether fields accept correctly formatted test values.\n\n**Preconditions and test data**\n\nA public form with identifiable requirements is available. Recorded dummy values appropriate to the selected fields.\n\n**Demonstration steps**\n\n1. Select and record the form and its field requirements.\n2. Enter non-personal correctly formatted values.\n3. Check local validation feedback.\n4. Clear the fields without submission.\n\n**Expected result**\n\nCorrectly formatted values are accepted without incorrect validation feedback.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Client-side positive testing only unless an authorized test environment is available. No false records.\n",
+      "suites": [
+        "TSU09"
+      ]
+    },
+    {
+      "id": "TC51",
+      "scenario": "TS14 (Form Input Validation)",
+      "title": "Verify empty required fields",
+      "fields": {
+        "Test Case ID": "TC51",
+        "Test Scenario": "TS14 (Form Input Validation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Selected website forms",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify empty required fields",
+        "Description/Summary of Test": "Check whether the form identifies missing required information.",
+        "Pre-condition": "A form with a required field is available.",
+        "Dependencies": "Required-field validation.",
+        "Test Steps": "1. Select and record the required field.\n2. Leave it empty.\n3. Check local validation without creating records.\n4. Record the displayed feedback.",
+        "Test Data": "Empty required field.",
+        "Expected Results": "The missing information is identified with appropriate validation feedback.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC51RequiredPublicFormFieldTest",
+      "presentation": "# TC51 Verify empty required fields\n\n**Purpose**\n\nCheck whether the form identifies missing required information.\n\n**Preconditions and test data**\n\nA form with a required field is available. Empty required field.\n\n**Demonstration steps**\n\n1. Select and record the required field.\n2. Leave it empty.\n3. Check local validation without creating records.\n4. Record the displayed feedback.\n\n**Expected result**\n\nThe missing information is identified with appropriate validation feedback.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Negative input testing. If submission is required and no authorized environment exists, mark Blocked.\n",
+      "suites": [
+        "TSU09"
+      ]
+    },
+    {
+      "id": "TC52",
+      "scenario": "TS14 (Form Input Validation)",
+      "title": "Verify incorrect input format",
+      "fields": {
+        "Test Case ID": "TC52",
+        "Test Scenario": "TS14 (Form Input Validation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Selected website forms",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify incorrect input format",
+        "Description/Summary of Test": "Check whether a format-specific field rejects incorrect values.",
+        "Pre-condition": "A public form with an identifiable input format is available.",
+        "Dependencies": "Client-side input format validation.",
+        "Test Steps": "1. Record the selected form and field.\n2. Enter a harmless value with incorrect format.\n3. Check local validation.\n4. Record feedback and clear the input.",
+        "Test Data": "An invalid value suitable for the field, e.g. invalid-email for email.",
+        "Expected Results": "The incorrect format is identified and understandable validation feedback is provided.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC52InvalidPublicFormInputFormatTest",
+      "presentation": "# TC52 Verify incorrect input format\n\n**Purpose**\n\nCheck whether a format-specific field rejects incorrect values.\n\n**Preconditions and test data**\n\nA public form with an identifiable input format is available. An invalid value suitable for the field, e.g. invalid-email for email.\n\n**Demonstration steps**\n\n1. Record the selected form and field.\n2. Enter a harmless value with incorrect format.\n3. Check local validation.\n4. Record feedback and clear the input.\n\n**Expected result**\n\nThe incorrect format is identified and understandable validation feedback is provided.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Negative input testing. Do not submit false records to the university system.\n",
+      "suites": [
+        "TSU09"
+      ]
+    },
+    {
+      "id": "TC53",
+      "scenario": "TS14 (Form Input Validation)",
+      "title": "Verify input length boundaries",
+      "fields": {
+        "Test Case ID": "TC53",
+        "Test Scenario": "TS14 (Form Input Validation)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Selected website forms",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify input length boundaries",
+        "Description/Summary of Test": "Check behaviour at a defined maximum field length.",
+        "Pre-condition": "A field with an identifiable maximum length is available.",
+        "Dependencies": "Client-side length validation.",
+        "Test Steps": "1. Record the stated maximum N.\n2. Enter a value of N−1 characters.\n3. Check a value of N characters.\n4. Check a value of N+1 characters locally.\n5. Record the behaviour and clear the field.",
+        "Test Data": "N−1, N and N+1 characters of harmless sample text.",
+        "Expected Results": "Within-limit values are accepted if otherwise valid. Above-limit values are prevented or clearly identified.",
+        "Post-Condition": "Clear test inputs and record the validation outcome without creating records.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC53PublicFormLengthBoundaryTest",
+      "presentation": "# TC53 Verify input length boundaries\n\n**Purpose**\n\nCheck behaviour at a defined maximum field length.\n\n**Preconditions and test data**\n\nA field with an identifiable maximum length is available. N−1, N and N+1 characters of harmless sample text.\n\n**Demonstration steps**\n\n1. Record the stated maximum N.\n2. Enter a value of N−1 characters.\n3. Check a value of N characters.\n4. Check a value of N+1 characters locally.\n5. Record the behaviour and clear the field.\n\n**Expected result**\n\nWithin-limit values are accepted if otherwise valid. Above-limit values are prevented or clearly identified.\n\n**Evidence and limitations**\n\nClear test inputs and record the validation outcome without creating records. Boundary testing. If no limit can be established, mark Blocked. Do not invent a limit or submit records.\n",
+      "suites": [
+        "TSU09"
+      ]
+    },
+    {
+      "id": "TC54",
+      "scenario": "TS15 (Website Performance and Latency)",
+      "title": "Measure homepage initial response time",
+      "fields": {
+        "Test Case ID": "TC54",
+        "Test Scenario": "TS15 (Website Performance and Latency)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Homepage initial response",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Measure homepage initial response time",
+        "Description/Summary of Test": "Measure the main document waiting time using Chrome Developer Tools.",
+        "Pre-condition": "Chrome Developer Tools, stable connection and agreed timing criteria are available.",
+        "Dependencies": "Homepage and Network timing information.",
+        "Test Steps": "1. Open the Network tab.\n2. Record cache and throttling settings.\n3. Visit the homepage.\n4. Record Waiting for server response (TTFB) for the main document.\n5. Repeat for three normal visits and calculate the median.",
+        "Test Data": "Homepage URL and three TTFB readings.",
+        "Expected Results": "Median TTFB is at most 1 second, subject to approval of the proposed coursework limit.",
+        "Post-Condition": "Record all readings, median, testing conditions and supporting evidence.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC54HomepageInitialResponseTest",
+      "presentation": "# TC54 Measure homepage initial response time\n\n**Purpose**\n\nMeasure the main document waiting time using Chrome Developer Tools.\n\n**Preconditions and test data**\n\nChrome Developer Tools, stable connection and agreed timing criteria are available. Homepage URL and three TTFB readings.\n\n**Demonstration steps**\n\n1. Open the Network tab.\n2. Record cache and throttling settings.\n3. Visit the homepage.\n4. Record Waiting for server response (TTFB) for the main document.\n5. Repeat for three normal visits and calculate the median.\n\n**Expected result**\n\nMedian TTFB is at most 1 second, subject to approval of the proposed coursework limit.\n\n**Evidence and limitations**\n\nRecord all readings, median, testing conditions and supporting evidence. TTFB includes network and server delays, not pure network latency. No artificial load. Confirm limit before execution.\n",
+      "suites": [
+        "TSU10"
+      ]
+    },
+    {
+      "id": "TC55",
+      "scenario": "TS15 (Website Performance and Latency)",
+      "title": "Measure homepage loading time",
+      "fields": {
+        "Test Case ID": "TC55",
+        "Test Scenario": "TS15 (Website Performance and Latency)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Homepage performance",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Measure homepage loading time",
+        "Description/Summary of Test": "Measure time until the browser load event completes.",
+        "Pre-condition": "Chrome Developer Tools, stable connection and agreed criteria are available.",
+        "Dependencies": "Homepage and Network Load timing.",
+        "Test Steps": "1. Open the Network tab.\n2. Record cache and throttling settings.\n3. Visit the homepage and record Load timing.\n4. Repeat for three normal visits under similar conditions.\n5. Calculate the median.",
+        "Test Data": "Homepage and three Load timings.",
+        "Expected Results": "Median homepage Load timing is at most 5 seconds, subject to approval of the proposed coursework limit.",
+        "Post-Condition": "Record all readings, median, testing conditions and supporting evidence.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC55HomepageLoadTimingTest",
+      "presentation": "# TC55 Measure homepage loading time\n\n**Purpose**\n\nMeasure time until the browser load event completes.\n\n**Preconditions and test data**\n\nChrome Developer Tools, stable connection and agreed criteria are available. Homepage and three Load timings.\n\n**Demonstration steps**\n\n1. Open the Network tab.\n2. Record cache and throttling settings.\n3. Visit the homepage and record Load timing.\n4. Repeat for three normal visits under similar conditions.\n5. Calculate the median.\n\n**Expected result**\n\nMedian homepage Load timing is at most 5 seconds, subject to approval of the proposed coursework limit.\n\n**Evidence and limitations**\n\nRecord all readings, median, testing conditions and supporting evidence. Load event is not a guarantee that all dynamically loaded content is ready. Record conditions.\n",
+      "suites": [
+        "TSU10"
+      ]
+    },
+    {
+      "id": "TC56",
+      "scenario": "TS15 (Website Performance and Latency)",
+      "title": "Measure search response time",
+      "fields": {
+        "Test Case ID": "TC56",
+        "Test Scenario": "TS15 (Website Performance and Latency)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Measure search response time",
+        "Description/Summary of Test": "Measure time between search submission and confirmed updated results.",
+        "Pre-condition": "Search, timing tools and agreed criteria are available.",
+        "Dependencies": "Public search and an observable result update.",
+        "Test Steps": "1. Prepare library in the search field.\n2. Start timing at submission.\n3. Stop when the updated result list is confirmed.\n4. Repeat for three separate normal searches.\n5. Calculate the median.",
+        "Test Data": "library and three response-time readings.",
+        "Expected Results": "Median search response time is at most 3 seconds, subject to approval of the proposed coursework limit.",
+        "Post-Condition": "Record all readings, median, testing conditions and supporting evidence.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC56LibrarySearchResponseTimingTest",
+      "presentation": "# TC56 Measure search response time\n\n**Purpose**\n\nMeasure time between search submission and confirmed updated results.\n\n**Preconditions and test data**\n\nSearch, timing tools and agreed criteria are available. library and three response-time readings.\n\n**Demonstration steps**\n\n1. Prepare library in the search field.\n2. Start timing at submission.\n3. Stop when the updated result list is confirmed.\n4. Repeat for three separate normal searches.\n5. Calculate the median.\n\n**Expected result**\n\nMedian search response time is at most 3 seconds, subject to approval of the proposed coursework limit.\n\n**Evidence and limitations**\n\nRecord all readings, median, testing conditions and supporting evidence. Use a consistent timing method. Mark Blocked if an update cannot be confirmed. No simultaneous requests.\n",
+      "suites": [
+        "TSU10"
+      ]
+    },
+    {
+      "id": "TC57",
+      "scenario": "TS15 (Website Performance and Latency)",
+      "title": "Measure selected page loading times",
+      "fields": {
+        "Test Case ID": "TC57",
+        "Test Scenario": "TS15 (Website Performance and Latency)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Selected public pages",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Measure selected page loading times",
+        "Description/Summary of Test": "Compare loading time of Announcements and Documents with the agreed limit.",
+        "Pre-condition": "Both pages, Chrome Developer Tools and agreed criteria are available.",
+        "Dependencies": "Announcements and Documents pages.",
+        "Test Steps": "1. Record browser, network and cache settings.\n2. Measure the Load event for Announcements on three separate visits.\n3. Repeat for Documents.\n4. Calculate the median for each page separately.",
+        "Test Data": "Announcements and Documents, three readings per page.",
+        "Expected Results": "Each page has a median Load timing of at most 5 seconds, subject to approval of the proposed coursework limit.",
+        "Post-Condition": "Record all readings, median, testing conditions and supporting evidence.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC57AnnouncementsDocumentsLoadTimingTest",
+      "presentation": "# TC57 Measure selected page loading times\n\n**Purpose**\n\nCompare loading time of Announcements and Documents with the agreed limit.\n\n**Preconditions and test data**\n\nBoth pages, Chrome Developer Tools and agreed criteria are available. Announcements and Documents, three readings per page.\n\n**Demonstration steps**\n\n1. Record browser, network and cache settings.\n2. Measure the Load event for Announcements on three separate visits.\n3. Repeat for Documents.\n4. Calculate the median for each page separately.\n\n**Expected result**\n\nEach page has a median Load timing of at most 5 seconds, subject to approval of the proposed coursework limit.\n\n**Evidence and limitations**\n\nRecord all readings, median, testing conditions and supporting evidence. Normal usage only. Report separate results and investigate external connection issues.\n",
+      "suites": [
+        "TSU10"
+      ]
+    },
+    {
+      "id": "TC58",
+      "scenario": "TS16 (Website Responsiveness)",
+      "title": "Verify desktop responsiveness",
+      "fields": {
+        "Test Case ID": "TC58",
+        "Test Scenario": "TS16 (Website Responsiveness)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website layout",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify desktop responsiveness",
+        "Description/Summary of Test": "Check the layout and usability at the selected desktop viewport.",
+        "Pre-condition": "Chrome Developer Tools are available.",
+        "Dependencies": "Homepage and selected public pages.",
+        "Test Steps": "1. Open the homepage and record the selected additional page.\n2. Set the viewport to 1366 × 768 CSS pixels.\n3. Inspect text, images, menus and buttons.\n4. Check selected navigation controls.",
+        "Test Data": "1366 × 768 CSS pixels.",
+        "Expected Results": "Main components are readable and usable without unintended overlap or cut-off controls.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC58DesktopResponsivenessTest",
+      "presentation": "# TC58 Verify desktop responsiveness\n\n**Purpose**\n\nCheck the layout and usability at the selected desktop viewport.\n\n**Preconditions and test data**\n\nChrome Developer Tools are available. 1366 × 768 CSS pixels.\n\n**Demonstration steps**\n\n1. Open the homepage and record the selected additional page.\n2. Set the viewport to 1366 × 768 CSS pixels.\n3. Inspect text, images, menus and buttons.\n4. Check selected navigation controls.\n\n**Expected result**\n\nMain components are readable and usable without unintended overlap or cut-off controls.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Visual responsiveness test. Record pages and viewport.\n",
+      "suites": [
+        "TSU11"
+      ]
+    },
+    {
+      "id": "TC59",
+      "scenario": "TS16 (Website Responsiveness)",
+      "title": "Verify tablet responsiveness",
+      "fields": {
+        "Test Case ID": "TC59",
+        "Test Scenario": "TS16 (Website Responsiveness)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website layout",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify tablet responsiveness",
+        "Description/Summary of Test": "Check layout and controls at the selected tablet viewport.",
+        "Pre-condition": "Chrome Developer Tools are available.",
+        "Dependencies": "Homepage and selected public pages.",
+        "Test Steps": "1. Open the homepage and the selected additional page.\n2. Set the viewport to 768 × 1024 CSS pixels.\n3. Inspect layout, text, images and menus.\n4. Check key controls.",
+        "Test Data": "768 × 1024 CSS pixels.",
+        "Expected Results": "Content and important controls remain readable and usable without unintended overlap or clipping.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC59TabletResponsivenessTest",
+      "presentation": "# TC59 Verify tablet responsiveness\n\n**Purpose**\n\nCheck layout and controls at the selected tablet viewport.\n\n**Preconditions and test data**\n\nChrome Developer Tools are available. 768 × 1024 CSS pixels.\n\n**Demonstration steps**\n\n1. Open the homepage and the selected additional page.\n2. Set the viewport to 768 × 1024 CSS pixels.\n3. Inspect layout, text, images and menus.\n4. Check key controls.\n\n**Expected result**\n\nContent and important controls remain readable and usable without unintended overlap or clipping.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Browser viewport test, not a physical tablet test.\n",
+      "suites": [
+        "TSU11"
+      ]
+    },
+    {
+      "id": "TC60",
+      "scenario": "TS16 (Website Responsiveness)",
+      "title": "Verify mobile responsiveness",
+      "fields": {
+        "Test Case ID": "TC60",
+        "Test Scenario": "TS16 (Website Responsiveness)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website layout",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify mobile responsiveness",
+        "Description/Summary of Test": "Check usability at the selected mobile viewport.",
+        "Pre-condition": "Chrome Developer Tools are available.",
+        "Dependencies": "Homepage and selected public pages.",
+        "Test Steps": "1. Open the homepage and selected additional page.\n2. Set the viewport to 390 × 844 CSS pixels.\n3. Inspect text, images, buttons and menus.\n4. Open the mobile menu and use a selected link.\n5. Check for clipped or overlapping content.",
+        "Test Data": "390 × 844 CSS pixels.",
+        "Expected Results": "Content remains readable and the menu and selected controls remain usable without unintended overlap or clipping.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC60MobileResponsivenessTest",
+      "presentation": "# TC60 Verify mobile responsiveness\n\n**Purpose**\n\nCheck usability at the selected mobile viewport.\n\n**Preconditions and test data**\n\nChrome Developer Tools are available. 390 × 844 CSS pixels.\n\n**Demonstration steps**\n\n1. Open the homepage and selected additional page.\n2. Set the viewport to 390 × 844 CSS pixels.\n3. Inspect text, images, buttons and menus.\n4. Open the mobile menu and use a selected link.\n5. Check for clipped or overlapping content.\n\n**Expected result**\n\nContent remains readable and the menu and selected controls remain usable without unintended overlap or clipping.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Browser viewport test. Record any horizontal overflow that prevents normal use.\n",
+      "suites": [
+        "TSU11"
+      ]
+    },
+    {
+      "id": "TC61",
+      "scenario": "TS16 (Website Responsiveness)",
+      "title": "Verify usability on a physical mobile phone",
+      "fields": {
+        "Test Case ID": "TC61",
+        "Test Scenario": "TS16 (Website Responsiveness)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Mobile website",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify usability on a physical mobile phone",
+        "Description/Summary of Test": "Check layout and touch interactions on an actual device.",
+        "Pre-condition": "An Android phone, Chrome and internet access are available.",
+        "Dependencies": "Physical mobile environment.",
+        "Test Steps": "1. Open the homepage on the phone.\n2. Inspect the layout.\n3. Open the navigation menu using touch.\n4. Select a public page.\n5. Check readability and touch controls.",
+        "Test Data": "Available Android phone and selected public page.",
+        "Expected Results": "The website displays readable content and supports normal touch navigation without major layout problems.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC61PhysicalAndroidUsabilityTest",
+      "presentation": "# TC61 Verify usability on a physical mobile phone\n\n**Purpose**\n\nCheck layout and touch interactions on an actual device.\n\n**Preconditions and test data**\n\nAn Android phone, Chrome and internet access are available. Available Android phone and selected public page.\n\n**Demonstration steps**\n\n1. Open the homepage on the phone.\n2. Inspect the layout.\n3. Open the navigation menu using touch.\n4. Select a public page.\n5. Check readability and touch controls.\n\n**Expected result**\n\nThe website displays readable content and supports normal touch navigation without major layout problems.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Record phone model, OS and browser versions. Mark Blocked if no device is available.\n",
+      "suites": [
+        "TSU11"
+      ]
+    },
+    {
+      "id": "TC62",
+      "scenario": "TS17 (Browser Compatibility)",
+      "title": "Verify navigation on Chrome and Firefox",
+      "fields": {
+        "Test Case ID": "TC62",
+        "Test Scenario": "TS17 (Browser Compatibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Homepage and navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify navigation on Chrome and Firefox",
+        "Description/Summary of Test": "Compare selected navigation across the two browsers on Windows 11.",
+        "Pre-condition": "Chrome and Firefox are installed on Windows 11.",
+        "Dependencies": "Both browsers and selected public link.",
+        "Test Steps": "1. Open the homepage in Chrome.\n2. Select and record an internal link and result.\n3. Repeat in Firefox with similar viewport and network conditions.\n4. Compare functionality and layout.",
+        "Test Data": "Chrome, Firefox and the same selected link.",
+        "Expected Results": "Both browsers display the homepage and open the intended destination without browser-specific functional or major layout problems.",
+        "Post-Condition": "Record separate environment details, results and supporting evidence for each environment.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC62ChromeFirefoxNavigationTest",
+      "presentation": "# TC62 Verify navigation on Chrome and Firefox\n\n**Purpose**\n\nCompare selected navigation across the two browsers on Windows 11.\n\n**Preconditions and test data**\n\nChrome and Firefox are installed on Windows 11. Chrome, Firefox and the same selected link.\n\n**Demonstration steps**\n\n1. Open the homepage in Chrome.\n2. Select and record an internal link and result.\n3. Repeat in Firefox with similar viewport and network conditions.\n4. Compare functionality and layout.\n\n**Expected result**\n\nBoth browsers display the homepage and open the intended destination without browser-specific functional or major layout problems.\n\n**Evidence and limitations**\n\nRecord separate environment details, results and supporting evidence for each environment. Browser compatibility only. Record browser versions separately.\n",
+      "suites": [
+        "TSU12"
+      ]
+    },
+    {
+      "id": "TC63",
+      "scenario": "TS17 (Browser Compatibility)",
+      "title": "Verify search on Chrome and Firefox",
+      "fields": {
+        "Test Case ID": "TC63",
+        "Test Scenario": "TS17 (Browser Compatibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify search on Chrome and Firefox",
+        "Description/Summary of Test": "Check whether a selected keyword search works on both browsers.",
+        "Pre-condition": "Chrome and Firefox are available on Windows 11.",
+        "Dependencies": "Both browsers and public search.",
+        "Test Steps": "1. Search for library in Chrome using the selected category.\n2. Record the result.\n3. Repeat in Firefox with the same data and similar conditions.\n4. Compare outcomes.",
+        "Test Data": "library and the same category, Chrome and Firefox.",
+        "Expected Results": "Both browsers complete the search and display relevant results when matching content exists.",
+        "Post-Condition": "Record separate environment details, results and supporting evidence for each environment.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC63ChromeFirefoxLibrarySearchTest",
+      "presentation": "# TC63 Verify search on Chrome and Firefox\n\n**Purpose**\n\nCheck whether a selected keyword search works on both browsers.\n\n**Preconditions and test data**\n\nChrome and Firefox are available on Windows 11. library and the same category, Chrome and Firefox.\n\n**Demonstration steps**\n\n1. Search for library in Chrome using the selected category.\n2. Record the result.\n3. Repeat in Firefox with the same data and similar conditions.\n4. Compare outcomes.\n\n**Expected result**\n\nBoth browsers complete the search and display relevant results when matching content exists.\n\n**Evidence and limitations**\n\nRecord separate environment details, results and supporting evidence for each environment. Record separate outcomes and versions. Exact counts may change with live content.\n",
+      "suites": [
+        "TSU12"
+      ]
+    },
+    {
+      "id": "TC64",
+      "scenario": "TS18 (Website Portability)",
+      "title": "Verify navigation on Windows 11 and Arch Linux",
+      "fields": {
+        "Test Case ID": "TC64",
+        "Test Scenario": "TS18 (Website Portability)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Homepage and navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify navigation on Windows 11 and Arch Linux",
+        "Description/Summary of Test": "Check whether selected navigation works consistently on both operating systems.",
+        "Pre-condition": "Windows 11 and Arch Linux with Google Chrome are ready.",
+        "Dependencies": "Both operating systems, comparable Chrome versions and selected link.",
+        "Test Steps": "1. Open Chrome on Windows 11.\n2. Open the homepage and select a recorded internal link.\n3. Record the outcome.\n4. Repeat using Chrome on Arch Linux.\n5. Compare results.",
+        "Test Data": "Windows 11, Arch Linux, Google Chrome and the same link.",
+        "Expected Results": "The homepage and selected link work correctly on both operating systems without OS-related loss of functionality.",
+        "Post-Condition": "Record separate environment details, results and supporting evidence for each environment.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC64WindowsArchNavigationTest",
+      "presentation": "# TC64 Verify navigation on Windows 11 and Arch Linux\n\n**Purpose**\n\nCheck whether selected navigation works consistently on both operating systems.\n\n**Preconditions and test data**\n\nWindows 11 and Arch Linux with Google Chrome are ready. Windows 11, Arch Linux, Google Chrome and the same link.\n\n**Demonstration steps**\n\n1. Open Chrome on Windows 11.\n2. Open the homepage and select a recorded internal link.\n3. Record the outcome.\n4. Repeat using Chrome on Arch Linux.\n5. Compare results.\n\n**Expected result**\n\nThe homepage and selected link work correctly on both operating systems without OS-related loss of functionality.\n\n**Evidence and limitations**\n\nRecord separate environment details, results and supporting evidence for each environment. Record OS, browser, viewport and network conditions. Mark Blocked if a required environment is unavailable.\n",
+      "suites": [
+        "TSU13"
+      ]
+    },
+    {
+      "id": "TC65",
+      "scenario": "TS18 (Website Portability)",
+      "title": "Verify search on Windows 11 and Arch Linux",
+      "fields": {
+        "Test Case ID": "TC65",
+        "Test Scenario": "TS18 (Website Portability)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website search",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify search on Windows 11 and Arch Linux",
+        "Description/Summary of Test": "Check the selected search on both operating systems.",
+        "Pre-condition": "Google Chrome and internet access are available on both operating systems.",
+        "Dependencies": "Both operating systems and public search.",
+        "Test Steps": "1. Search for library using Chrome on Windows 11.\n2. Record the result and category.\n3. Repeat in Chrome on Arch Linux with the same keyword and category.\n4. Compare outcomes.",
+        "Test Data": "library, same category, Windows 11 and Arch Linux.",
+        "Expected Results": "Both environments complete the search and display relevant library information when available.",
+        "Post-Condition": "Record separate environment details, results and supporting evidence for each environment.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC65WindowsArchLibrarySearchTest",
+      "presentation": "# TC65 Verify search on Windows 11 and Arch Linux\n\n**Purpose**\n\nCheck the selected search on both operating systems.\n\n**Preconditions and test data**\n\nGoogle Chrome and internet access are available on both operating systems. library, same category, Windows 11 and Arch Linux.\n\n**Demonstration steps**\n\n1. Search for library using Chrome on Windows 11.\n2. Record the result and category.\n3. Repeat in Chrome on Arch Linux with the same keyword and category.\n4. Compare outcomes.\n\n**Expected result**\n\nBoth environments complete the search and display relevant library information when available.\n\n**Evidence and limitations**\n\nRecord separate environment details, results and supporting evidence for each environment. Portability test. Use comparable browser versions and record environment differences.\n",
+      "suites": [
+        "TSU13"
+      ]
+    },
+    {
+      "id": "TC66",
+      "scenario": "TS19 (Website Usability and Accessibility)",
+      "title": "Verify keyboard navigation",
+      "fields": {
+        "Test Case ID": "TC66",
+        "Test Scenario": "TS19 (Website Usability and Accessibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website navigation",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify keyboard navigation",
+        "Description/Summary of Test": "Check whether important controls can be reached and used without a mouse.",
+        "Pre-condition": "Homepage and selected public pages are accessible.",
+        "Dependencies": "Interactive navigation controls.",
+        "Test Steps": "1. Open the homepage.\n2. Use Tab and Shift+Tab to reach selected controls.\n3. Activate links using Enter and buttons using the appropriate keyboard key.\n4. Check the order and resulting navigation.",
+        "Test Data": "Tab, Shift+Tab, Enter and Space where appropriate.",
+        "Expected Results": "Selected controls are reachable and usable in a logical focus order, without keyboard traps.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC66KeyboardNavigationTest",
+      "presentation": "# TC66 Verify keyboard navigation\n\n**Purpose**\n\nCheck whether important controls can be reached and used without a mouse.\n\n**Preconditions and test data**\n\nHomepage and selected public pages are accessible. Tab, Shift+Tab, Enter and Space where appropriate.\n\n**Demonstration steps**\n\n1. Open the homepage.\n2. Use Tab and Shift+Tab to reach selected controls.\n3. Activate links using Enter and buttons using the appropriate keyboard key.\n4. Check the order and resulting navigation.\n\n**Expected result**\n\nSelected controls are reachable and usable in a logical focus order, without keyboard traps.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Manual accessibility check. This is not a full accessibility audit.\n",
+      "suites": [
+        "TSU14"
+      ]
+    },
+    {
+      "id": "TC67",
+      "scenario": "TS19 (Website Usability and Accessibility)",
+      "title": "Verify visible keyboard focus",
+      "fields": {
+        "Test Case ID": "TC67",
+        "Test Scenario": "TS19 (Website Usability and Accessibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website interface",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify visible keyboard focus",
+        "Description/Summary of Test": "Check that the focused control can be identified.",
+        "Pre-condition": "Selected public pages contain interactive controls.",
+        "Dependencies": "Keyboard focus indicators.",
+        "Test Steps": "1. Open a selected page.\n2. Use Tab to move between links, fields and buttons.\n3. Observe the focus indication for each selected control.",
+        "Test Data": "Selected links, fields and buttons.",
+        "Expected Results": "Each selected focused control has a visible focus indicator.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC67VisibleKeyboardFocusTest",
+      "presentation": "# TC67 Verify visible keyboard focus\n\n**Purpose**\n\nCheck that the focused control can be identified.\n\n**Preconditions and test data**\n\nSelected public pages contain interactive controls. Selected links, fields and buttons.\n\n**Demonstration steps**\n\n1. Open a selected page.\n2. Use Tab to move between links, fields and buttons.\n3. Observe the focus indication for each selected control.\n\n**Expected result**\n\nEach selected focused control has a visible focus indicator.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Manual visual accessibility testing. Capture any missing focus indication.\n",
+      "suites": [
+        "TSU14"
+      ]
+    },
+    {
+      "id": "TC68",
+      "scenario": "TS19 (Website Usability and Accessibility)",
+      "title": "Verify readability at 200% zoom",
+      "fields": {
+        "Test Case ID": "TC68",
+        "Test Scenario": "TS19 (Website Usability and Accessibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website content and layout",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify readability at 200% zoom",
+        "Description/Summary of Test": "Check whether users can enlarge content without losing important information or functionality.",
+        "Pre-condition": "Chrome and selected public pages are available.",
+        "Dependencies": "Browser zoom.",
+        "Test Steps": "1. Inspect the selected page at 100% zoom.\n2. Increase zoom to 200%.\n3. Check text, menus and controls for loss of content or functionality.\n4. Restore 100% zoom.",
+        "Test Data": "100% and 200% browser zoom.",
+        "Expected Results": "Text remains readable and important content and functionality remain available at 200% zoom.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC68BrowserZoomReadabilityTest",
+      "presentation": "# TC68 Verify readability at 200% zoom\n\n**Purpose**\n\nCheck whether users can enlarge content without losing important information or functionality.\n\n**Preconditions and test data**\n\nChrome and selected public pages are available. 100% and 200% browser zoom.\n\n**Demonstration steps**\n\n1. Inspect the selected page at 100% zoom.\n2. Increase zoom to 200%.\n3. Check text, menus and controls for loss of content or functionality.\n4. Restore 100% zoom.\n\n**Expected result**\n\nText remains readable and important content and functionality remain available at 200% zoom.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Coursework accessibility check, not a full standards compliance assessment.\n",
+      "suites": [
+        "TSU14"
+      ]
+    },
+    {
+      "id": "TC69",
+      "scenario": "TS19 (Website Usability and Accessibility)",
+      "title": "Verify form labels and control descriptions",
+      "fields": {
+        "Test Case ID": "TC69",
+        "Test Scenario": "TS19 (Website Usability and Accessibility)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Search and login forms",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify form labels and control descriptions",
+        "Description/Summary of Test": "Check that users can understand selected form fields and controls.",
+        "Pre-condition": "Public search and login interfaces are accessible.",
+        "Dependencies": "Visible labels and accessible control names.",
+        "Test Steps": "1. Open the search form.\n2. Inspect the input and button labels.\n3. Open the login form.\n4. Inspect username and password labels.\n5. Check accessible names with Developer Tools if needed.",
+        "Test Data": "Search, username and password fields and related controls.",
+        "Expected Results": "Each selected control has an understandable purpose and appropriate accessible name.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC69AccessibleFormControlNamesTest",
+      "presentation": "# TC69 Verify form labels and control descriptions\n\n**Purpose**\n\nCheck that users can understand selected form fields and controls.\n\n**Preconditions and test data**\n\nPublic search and login interfaces are accessible. Search, username and password fields and related controls.\n\n**Demonstration steps**\n\n1. Open the search form.\n2. Inspect the input and button labels.\n3. Open the login form.\n4. Inspect username and password labels.\n5. Check accessible names with Developer Tools if needed.\n\n**Expected result**\n\nEach selected control has an understandable purpose and appropriate accessible name.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. No credentials or personal information are entered or submitted.\n",
+      "suites": [
+        "TSU14"
+      ]
+    },
+    {
+      "id": "TC70",
+      "scenario": "TS20 (Website Content Quality)",
+      "title": "Verify displayed images",
+      "fields": {
+        "Test Case ID": "TC70",
+        "Test Scenario": "TS20 (Website Content Quality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Website images",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify displayed images",
+        "Description/Summary of Test": "Check whether images on selected pages are rendered correctly.",
+        "Pre-condition": "Homepage, News and selected public pages are accessible.",
+        "Dependencies": "Published images.",
+        "Test Steps": "1. Record the pages to be inspected.\n2. Open each page.\n3. Allow visible images to load and scroll normally.\n4. Inspect missing or broken images.\n5. Record affected entries.",
+        "Test Data": "Images on the recorded pages.",
+        "Expected Results": "The inspected expected images render without broken-image indicators or unintended missing content.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC70DisplayedImagesTest",
+      "presentation": "# TC70 Verify displayed images\n\n**Purpose**\n\nCheck whether images on selected pages are rendered correctly.\n\n**Preconditions and test data**\n\nHomepage, News and selected public pages are accessible. Images on the recorded pages.\n\n**Demonstration steps**\n\n1. Record the pages to be inspected.\n2. Open each page.\n3. Allow visible images to load and scroll normally.\n4. Inspect missing or broken images.\n5. Record affected entries.\n\n**Expected result**\n\nThe inspected expected images render without broken-image indicators or unintended missing content.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Visual and content quality testing. Do not classify intentionally absent images as defects.\n",
+      "suites": [
+        "TSU15"
+      ]
+    },
+    {
+      "id": "TC71",
+      "scenario": "TS20 (Website Content Quality)",
+      "title": "Verify spelling and unintended duplication",
+      "fields": {
+        "Test Case ID": "TC71",
+        "Test Scenario": "TS20 (Website Content Quality)",
+        "Test Priority": "P3 - Secondary usability",
+        "Name of the Module": "Website textual content",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify spelling and unintended duplication",
+        "Description/Summary of Test": "Check selected content for clear spelling errors and duplicated information.",
+        "Pre-condition": "Selected page content is readable.",
+        "Dependencies": "Homepage, News and Announcements content.",
+        "Test Steps": "1. Record the selected pages and headings.\n2. Read titles and content.\n3. Check for clear spelling errors.\n4. Check for unintended duplication.\n5. Record each confirmed problem.",
+        "Test Data": "Selected headings, titles and text.",
+        "Expected Results": "The inspected content is understandable and has no clear spelling errors or unintended duplicate entries.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC71SpellingAndDuplicationTest",
+      "presentation": "# TC71 Verify spelling and unintended duplication\n\n**Purpose**\n\nCheck selected content for clear spelling errors and duplicated information.\n\n**Preconditions and test data**\n\nSelected page content is readable. Selected headings, titles and text.\n\n**Demonstration steps**\n\n1. Record the selected pages and headings.\n2. Read titles and content.\n3. Check for clear spelling errors.\n4. Check for unintended duplication.\n5. Record each confirmed problem.\n\n**Expected result**\n\nThe inspected content is understandable and has no clear spelling errors or unintended duplicate entries.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Manual review. Proper names and intentionally repeated navigation are not automatically errors.\n",
+      "suites": [
+        "TSU15"
+      ]
+    },
+    {
+      "id": "TC72",
+      "scenario": "TS20 (Website Content Quality)",
+      "title": "Verify information completeness and consistency",
+      "fields": {
+        "Test Case ID": "TC72",
+        "Test Scenario": "TS20 (Website Content Quality)",
+        "Test Priority": "P2 - Important",
+        "Name of the Module": "Public website information",
+        "Test Executed by": "",
+        "Date of the Test Execution": "",
+        "Name or Test Title": "Verify information completeness and consistency",
+        "Description/Summary of Test": "Check whether selected published information is complete and consistent where it can be verified.",
+        "Pre-condition": "Selected content and reliable comparison information are available.",
+        "Dependencies": "Published academic, news and announcement information.",
+        "Test Steps": "1. Record the selected pages.\n2. Inspect titles, dates and details.\n3. Compare related information across available official pages.\n4. Investigate missing, inconsistent or outdated information.\n5. Record confirmed issues separately from observations.",
+        "Test Data": "Selected published information and available official comparison sources.",
+        "Expected Results": "Inspected information is complete for its stated purpose and consistent with available official evidence.",
+        "Post-Condition": "The outcome, testing environment and supporting evidence will be recorded.",
+        "Actual Result": "",
+        "Status": "",
+        "Notes": ""
+      },
+      "className": "TC72PublishedInformationConsistencyTest",
+      "presentation": "# TC72 Verify information completeness and consistency\n\n**Purpose**\n\nCheck whether selected published information is complete and consistent where it can be verified.\n\n**Preconditions and test data**\n\nSelected content and reliable comparison information are available. Selected published information and available official comparison sources.\n\n**Demonstration steps**\n\n1. Record the selected pages.\n2. Inspect titles, dates and details.\n3. Compare related information across available official pages.\n4. Investigate missing, inconsistent or outdated information.\n5. Record confirmed issues separately from observations.\n\n**Expected result**\n\nInspected information is complete for its stated purpose and consistent with available official evidence.\n\n**Evidence and limitations**\n\nThe outcome, testing environment and supporting evidence will be recorded. Do not claim outdated or inaccurate content without sufficient evidence.\n",
+      "suites": [
+        "TSU15"
+      ]
+    }
+  ],
+  "documentedSuites": [
+    {
+      "body_index": 610,
+      "fields": {
+        "Test Suite ID": "TSU01",
+        "Test Suite Name": "Public Contact Information Test Suite",
+        "Objective": "Check the completeness, clarity, and consistency of emergency service and campus contact information.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The Emergency Services and Contact us directories are accessible.",
+        "Exit Criteria": "Contact information is clearly displayed, telephone numbers are complete or marked as unavailable, and directory navigation works correctly.",
+        "Included Test Cases": "TC01–TC06"
+      },
+      "case_ids": [
+        "TC01",
+        "TC02",
+        "TC03",
+        "TC04",
+        "TC05",
+        "TC06"
+      ]
+    },
+    {
+      "body_index": 613,
+      "fields": {
+        "Test Suite ID": "TSU02",
+        "Test Suite Name": "Archive and News Navigation Test Suite",
+        "Objective": "Check archive filters, news listings, article links, and navigation between pages.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "Monthly Archives and News pages are accessible, and the required records and controls are available.",
+        "Exit Criteria": "Archive filters display the expected records, selected articles open correctly, and users can return to the news listing.",
+        "Included Test Cases": "TC07–TC09, TC31–TC33"
+      },
+      "case_ids": [
+        "TC07",
+        "TC08",
+        "TC09",
+        "TC31",
+        "TC32",
+        "TC33"
+      ]
+    },
+    {
+      "body_index": 617,
+      "fields": {
+        "Test Suite ID": "TSU03",
+        "Test Suite Name": "Public Keyword Search Test Suite",
+        "Objective": "Check search functionality using matching, unmatched, and empty keywords, keyword variations, and available search filters.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The public search interface and required search controls are available.",
+        "Exit Criteria": "Matching keywords return relevant results, unmatched and empty inputs are handled properly, available filters work correctly, and selected results open their intended pages.",
+        "Included Test Cases": "TC10–TC13, TC16–TC19"
+      },
+      "case_ids": [
+        "TC10",
+        "TC11",
+        "TC12",
+        "TC13",
+        "TC16",
+        "TC17",
+        "TC18",
+        "TC19"
+      ]
+    },
+    {
+      "body_index": 620,
+      "fields": {
+        "Test Suite ID": "TSU04",
+        "Test Suite Name": "Academic Program Information Test Suite",
+        "Objective": "Check public portal program navigation, academic program filters, keyword search, and program details.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The university portal and Programs A to Z are accessible, and the required controls are available.",
+        "Exit Criteria": "Program navigation works correctly, program filters return appropriate results, and selected program details are displayed correctly.",
+        "Included Test Cases": "TC14–TC15, TC20–TC23"
+      },
+      "case_ids": [
+        "TC14",
+        "TC15",
+        "TC20",
+        "TC21",
+        "TC22",
+        "TC23"
+      ]
+    },
+    {
+      "body_index": 19,
+      "fields": {
+        "Test Suite ID": "TSU05",
+        "Test Suite Name": "Announcement Pagination Test Suite",
+        "Objective": "Check navigation between announcement pages using the page numbers, Previous, and Next controls.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The Announcements page is accessible and contains the required pagination controls.",
+        "Exit Criteria": "Selecting a page displays its corresponding announcements, and pagination controls work correctly on the first, intermediate, and last pages as applicable.",
+        "Included Test Cases": "TC24–TC27"
+      },
+      "case_ids": [
+        "TC24",
+        "TC25",
+        "TC26",
+        "TC27"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 22,
+      "fields": {
+        "Test Suite ID": "TSU06",
+        "Test Suite Name": "Document Access Test Suite",
+        "Objective": "Check opening, downloading, and navigating the selected admission policy PDF.",
+        "Test Environment": "Google Chrome on Windows 11 with a PDF viewer and sufficient storage.",
+        "Entry Criteria": "The Documents page, selected PDF, and required document controls are available.",
+        "Exit Criteria": "The selected PDF opens and downloads correctly, its title matches the selected document, and the inspected pages are readable and accessible.",
+        "Included Test Cases": "TC28–TC30"
+      },
+      "case_ids": [
+        "TC28",
+        "TC29",
+        "TC30"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 26,
+      "fields": {
+        "Test Suite ID": "TSU07",
+        "Test Suite Name": "Homepage and Navigation Test Suite",
+        "Objective": "Check homepage loading, displayed content, header links, footer links, and external links.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The AAU homepage is accessible, and the selected navigation controls are available.",
+        "Exit Criteria": "The homepage displays its main components correctly, and selected navigation links open their intended pages.",
+        "Included Test Cases": "TC34–TC37"
+      },
+      "case_ids": [
+        "TC34",
+        "TC35",
+        "TC36",
+        "TC37"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 29,
+      "fields": {
+        "Test Suite ID": "TSU08",
+        "Test Suite Name": "Authentication Test Suite",
+        "Objective": "Check login, logout, input validation, password masking, session termination, and password recovery.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "The login interface and required controls are available. An authorized test account and approved recovery information are available for tests that require them.",
+        "Exit Criteria": "Valid credentials are accepted, invalid or missing credentials are handled correctly, password characters are hidden by default, logout ends the session, and the supported password recovery process works correctly.",
+        "Included Test Cases": "TC38–TC49"
+      },
+      "case_ids": [
+        "TC38",
+        "TC39",
+        "TC40",
+        "TC41",
+        "TC42",
+        "TC43",
+        "TC44",
+        "TC45",
+        "TC46",
+        "TC47",
+        "TC48",
+        "TC49"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 33,
+      "fields": {
+        "Test Suite ID": "TSU09",
+        "Test Suite Name": "Form Validation Test Suite",
+        "Objective": "Check how selected website forms handle valid inputs, invalid inputs, empty required fields, and input length limits.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "Selected forms and their input requirements are available.",
+        "Exit Criteria": "Valid inputs are accepted, invalid and missing inputs are handled correctly, and defined input length limits are applied.",
+        "Included Test Cases": "TC50–TC53"
+      },
+      "case_ids": [
+        "TC50",
+        "TC51",
+        "TC52",
+        "TC53"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 36,
+      "fields": {
+        "Test Suite ID": "TSU10",
+        "Test Suite Name": "Performance and Latency Test Suite",
+        "Objective": "Measure website initial response time, page-loading time, and search response time under normal usage conditions.",
+        "Test Environment": "Google Chrome on Windows 11, Chrome Developer Tools, and a stable internet connection.",
+        "Entry Criteria": "Selected website pages and timing tools are available, and the proposed performance acceptance limits have been agreed upon.",
+        "Exit Criteria": "The median of three measurements for each test meets the agreed coursework limits: initial response time within 1 second, page-loading time within 5 seconds, and search response time within 3 seconds.",
+        "Included Test Cases": "TC54–TC57"
+      },
+      "case_ids": [
+        "TC54",
+        "TC55",
+        "TC56",
+        "TC57"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 40,
+      "fields": {
+        "Test Suite ID": "TSU11",
+        "Test Suite Name": "Responsiveness Test Suite",
+        "Objective": "Check whether the website layout and functionalities work properly on different screen sizes and a physical mobile device.",
+        "Test Environment": "Google Chrome on Windows 11 with Chrome Developer Tools and an Android mobile phone, if available.",
+        "Entry Criteria": "The website and required testing tools are available. A physical mobile phone is available for the related test case.",
+        "Exit Criteria": "Website content remains readable, and important menus, links, buttons, and other controls remain usable without unintended overlap or missing content.",
+        "Included Test Cases": "TC58–TC61"
+      },
+      "case_ids": [
+        "TC58",
+        "TC59",
+        "TC60",
+        "TC61"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 43,
+      "fields": {
+        "Test Suite ID": "TSU12",
+        "Test Suite Name": "Browser Compatibility Test Suite",
+        "Objective": "Check whether selected website functionalities work correctly on Google Chrome and Mozilla Firefox.",
+        "Test Environment": "Google Chrome and Mozilla Firefox on Windows 11.",
+        "Entry Criteria": "Both browsers are installed and configured, and the selected website features are accessible.",
+        "Exit Criteria": "Selected navigation and search functionalities work correctly on both browsers without significant browser-related problems.",
+        "Included Test Cases": "TC62–TC63"
+      },
+      "case_ids": [
+        "TC62",
+        "TC63"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 47,
+      "fields": {
+        "Test Suite ID": "TSU13",
+        "Test Suite Name": "Portability Test Suite",
+        "Objective": "Check whether selected website functionalities work correctly on different operating systems.",
+        "Test Environment": "Google Chrome on Windows 11 and Arch Linux.",
+        "Entry Criteria": "Both operating systems are available and configured with comparable Google Chrome versions and internet access.",
+        "Exit Criteria": "Selected navigation and search functionalities work correctly on both operating systems under similar testing conditions.",
+        "Included Test Cases": "TC64–TC65"
+      },
+      "case_ids": [
+        "TC64",
+        "TC65"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 50,
+      "fields": {
+        "Test Suite ID": "TSU14",
+        "Test Suite Name": "Usability and Accessibility Test Suite",
+        "Objective": "Check whether the website is easy to use and whether important website controls and information are accessible.",
+        "Test Environment": "Google Chrome on Windows 11, a keyboard, and Chrome Developer Tools where required.",
+        "Entry Criteria": "Selected website pages, forms, and interactive controls are available.",
+        "Exit Criteria": "Important controls can be accessed using the keyboard, focus indicators are visible, text remains readable when enlarged, and form labels and control names are understandable.",
+        "Included Test Cases": "TC66–TC69"
+      },
+      "case_ids": [
+        "TC66",
+        "TC67",
+        "TC68",
+        "TC69"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    },
+    {
+      "body_index": 54,
+      "fields": {
+        "Test Suite ID": "TSU15",
+        "Test Suite Name": "Content Quality Test Suite",
+        "Objective": "Check the quality, completeness, readability, and consistency of published website content.",
+        "Test Environment": "Google Chrome on Windows 11.",
+        "Entry Criteria": "Selected website pages and the required published information are accessible.",
+        "Exit Criteria": "Inspected images display correctly, and the reviewed content contains no confirmed spelling errors, unnecessary duplication, incomplete information, or inconsistencies.",
+        "Included Test Cases": "TC70–TC72"
+      },
+      "case_ids": [
+        "TC70",
+        "TC71",
+        "TC72"
+      ],
+      "source_file": "AAU_Section_3_4_Test_Suites.docx"
+    }
+  ],
+  "expectedSuiteCount": 15,
+  "suiteSourceFile": "AAU_Section_3_4_Test_Suites.docx",
+  "suiteSourceSha256": "f33442eb71c560e57df174d3c76cd6548bc8218e170def28372106c48a83fe96"
+}

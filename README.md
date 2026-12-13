@@ -1,80 +1,37 @@
-<div align="center">
-  <img src="assets/aau-logo.png" alt="Addis Ababa University emblem" width="112" />
+# AAU Website Testing
 
-  # AAU Website Testing
+This student group project uses Java, Selenium WebDriver and TestNG to evaluate selected Addis Ababa University website workflows. The revised catalog has **72 test cases across 20 scenarios**. Each case keeps its original TC01–TC72 number and belongs to one or more of the 15 documented suites.
 
-  **A Java and Selenium testing project for selected public university website workflows**
+## Reviewed results
 
-  `Java 21` · `Selenium WebDriver` · `TestNG` · `Maven`
-</div>
+The [12 December 2026 results snapshot](reports/reviewed-results.csv) records **48 passed, 13 failed, and 11 blocked** cases. The recorded automation result and reviewed outcome are listed separately. A blocked result identifies a prerequisite or evidence limit that prevented a verdict. These results describe the recorded coursework cycle.
 
-## Overview
+Cases cover site navigation, search, programme listings, announcements, documents, responsive layouts, browser and operating-system comparisons, accessibility, and selected form checks. Account and recovery checks require authorized test access. The public input checks validate fields in the browser without submitting the forms.
 
-This software testing and quality assurance group assignment examines selected public pages of the Addis Ababa University website. It combines automated browser checks with manual review of captured evidence. The cases cover navigation, search, contact information, announcements, and document access.
+## Setup
 
-The checks exercise the public website as it appeared during the recorded runs. They do not cover authenticated student or staff functions, and their findings should not be treated as a current assessment of the website.
-
-## What is tested
-
-| Case | Area | Recorded automation | Final report |
-| --- | --- | --- | --- |
-| TC01 | Emergency services directory | Skipped: content review | Fail after review |
-| TC02 | Campus telephone information | Skipped: content review | Fail after review |
-| TC03 | Monthly archive links | Fail | Fail |
-| TC04 | Unmatched search feedback | Skipped | Blocked |
-| TC05 | Public portal programs | Skipped: navigation review | Fail after review |
-| TC06 | Library keyword search | Pass | Pass |
-| TC07 | Undergraduate program search | Pass | Pass |
-| TC08 | Announcement pagination | Pass | Pass |
-| TC09 | Admission policy PDF | Skipped: visual review | Pass after review |
-| TC10 | News article access | Skipped | Blocked |
-
-### Understanding the results
-
-The saved Maven/TestNG reports contain **3 passed, 1 failed, and 6 skipped** cases. The cases were run individually, so these are the latest saved results for each class, not a single suite run.
-
-The group’s December 2026 report records **4 passed, 4 failed, and 2 blocked** after manual review. The table keeps those final case decisions separate from the automation results. A skipped test is not automatically a pass, and Maven's `BUILD SUCCESS` can occur when a case is skipped.
-
-Execution logs and selected screenshots are available in [`evidence/`](evidence/). The published logs are copies with local paths and contact details redacted; the original evidence remains in the local project. Results describe the observed runs and are not a claim about the website's current state.
-
-## Getting started
-
-### Requirements
-
-- Java 21
-- Maven
-- Google Chrome and a compatible ChromeDriver (Selenium Manager can resolve the driver when available)
-- Network access to the public pages under test
-
-Compile the project without running browser tests:
+Use Java 21, Maven, and Python 3.10 or later. Run the following from the project root to compile the suite:
 
 ```sh
-mvn -DskipTests test
+mvn test-compile
+python run_aau.py --help
 ```
 
-Run one case at a time, for example:
+For an approved test run, choose a case or suite explicitly:
 
 ```sh
-mvn -Dtest=TC06LibrarySearchTest test
+python run_aau.py --case TC01
+python run_aau.py --suite TSU01
 ```
 
-On Windows PowerShell, quote the test option if needed:
+The runner uses Chrome by default and supports Firefox. Use `--headed` for a visible browser, `--online` if Maven is allowed to download dependencies, and `--evidence-root` to choose a local evidence folder. Set the appropriate browser binary or driver path through the process environment when needed. Supply any authorized test-account settings through the process environment.
 
-```powershell
-mvn "-Dtest=TC06LibrarySearchTest" test
-```
+## Files
 
-The tests open Chrome and interact with live public pages. Some cases use specific dates or page content, require manual evidence review, or may be affected by website and network changes. Captured evidence is written to `target/aau-evidence/`; Maven reports are written to `target/surefire-reports/`.
+- [Case catalog](aau-ordered-cases.json) contains the definitions and suite assignments.
+- [Ordered TestNG suite](aau-ordered-suite.xml) lists the classes in case order.
+- [Python runner](run_aau.py) compiles the project before launching selected cases.
+- [Report generator](report_aau.py) builds reports offline from a local evidence cycle and its reviewed decisions.
+- [Reviewed results](reports/reviewed-results.csv) contains the public case-level record. Raw execution logs, screenshots and group documents are kept with the coursework records.
 
-## Project structure
-
-```text
-src/test/java/   Selenium and TestNG test cases
-evidence/        Redacted execution logs and selected screenshots
-assets/          University logo used to identify the site under test
-pom.xml          Maven dependencies and build configuration
-```
-
-## Attribution
-
-This is a student group assignment at Bahir Dar University, testing selected pages of Addis Ababa University's website. The university emblem is sourced from the [AAU website](https://www.aau.edu.et/images/aauLogo.png) and belongs to its respective owner. Its use identifies the website under test; it does not imply university endorsement.
+The first Git commit contains the earlier ten-case version.

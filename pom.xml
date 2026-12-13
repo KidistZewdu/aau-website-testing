@@ -12,6 +12,7 @@
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <surefire.reportsDirectory>${project.build.directory}/surefire-reports</surefire.reportsDirectory>
     </properties>
 
     <dependencies>
@@ -43,6 +44,7 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.6.1</version>
                 <configuration>
+                    <reportsDirectory>${surefire.reportsDirectory}</reportsDirectory>
                     <failIfNoTests>true</failIfNoTests>
                 </configuration>
             </plugin>

@@ -1,0 +1,73 @@
+Case ID,Scenario,Test case,Suites,Recorded automation,Reviewed outcome,Record type
+TC01,TS01 (Emergency Services Contact Information),Verify emergency-service information,TSU01,FAIL,Fail,Recorded test attempt
+TC02,TS01 (Emergency Services Contact Information),Verify the Emergency Services link,TSU01,PASS,Pass,Recorded test attempt
+TC03,TS01 (Emergency Services Contact Information),Verify emergency telephone number format,TSU01,SKIP,Blocked,Recorded test attempt
+TC04,TS01 (Emergency Services Contact Information),Verify directory pagination,TSU01,SKIP,Blocked,Recorded test attempt
+TC05,TS02 (Campus Telephone Information),Verify completeness of two campus telephone entries,TSU01,PASS,Fail,Recorded test attempt
+TC06,TS02 (Campus Telephone Information),Verify consistency of campus contact information,TSU01,PASS,Pass,Recorded test attempt
+TC07,TS03 (Monthly Archive Destinations),Verify two November 2026 archive links,TSU02,FAIL,Fail,Recorded test attempt
+TC08,TS03 (Monthly Archive Destinations),Verify filtering by month and year,TSU02,PASS,Pass,Recorded test attempt
+TC09,TS03 (Monthly Archive Destinations),Verify changing the archive month,TSU02,PASS,Pass,Recorded test attempt
+TC10,TS04 (Feedback for an Unmatched Search),Verify feedback after an unmatched search,TSU03,FAIL,Fail,Recorded test attempt
+TC11,TS04 (Feedback for an Unmatched Search),Verify an unmatched keyword from the homepage,TSU03,FAIL,Fail,Recorded test attempt
+TC12,TS04 (Feedback for an Unmatched Search),Verify searching again after an unmatched search,TSU03,PASS,Pass,Recorded test attempt
+TC13,TS04 (Feedback for an Unmatched Search),Verify search with an empty keyword,TSU03,PASS,Fail,Recorded test attempt
+TC14,TS05 (Public Portal Programs Navigation),Verify the public Programs control,TSU04,Not applicable,Fail,Direct browser check
+TC15,TS05 (Public Portal Programs Navigation),Verify Programs navigation using the keyboard,TSU04,FAIL,Fail,Recorded test attempt
+TC16,TS06 (Library Keyword Search),Verify search results for library,TSU03,SKIP,Pass,Recorded test attempt
+TC17,TS06 (Library Keyword Search),Verify a capitalized search keyword,TSU03,SKIP,Pass,Recorded test attempt
+TC18,TS06 (Library Keyword Search),Verify opening a library search result,TSU03,PASS,Pass,Recorded test attempt
+TC19,TS06 (Library Keyword Search),Verify search category filtering,TSU03,PASS,Pass,Recorded test attempt
+TC20,TS07 (Undergraduate Program Search),Verify undergraduate program search for Amharic,TSU04,FAIL,Pass,Recorded test attempt
+TC21,TS07 (Undergraduate Program Search),Verify the Undergraduate filter without a keyword,TSU04,FAIL,Pass,Recorded test attempt
+TC22,TS07 (Undergraduate Program Search),Verify an unmatched undergraduate program search,TSU04,PASS,Pass,Recorded test attempt
+TC23,TS07 (Undergraduate Program Search),Verify access to program details,TSU04,PASS,Pass,Recorded test attempt
+TC24,TS08 (Announcement Pagination Using the Mouse),Verify mouse navigation to announcements page 2,TSU05,PASS,Pass,Recorded test attempt
+TC25,TS08 (Announcement Pagination Using the Mouse),Verify Previous pagination,TSU05,PASS,Pass,Recorded test attempt
+TC26,TS08 (Announcement Pagination Using the Mouse),Verify Next pagination,TSU05,PASS,Pass,Recorded test attempt
+TC27,TS08 (Announcement Pagination Using the Mouse),Verify pagination at the last page,TSU05,PASS,Pass,Recorded test attempt
+TC28,TS09 (Admission Policy PDF Access),Verify opening of the admission policy PDF,TSU06,SKIP,Pass,Recorded test attempt
+TC29,TS09 (Admission Policy PDF Access),Verify saving and opening the admission policy PDF,TSU06,SKIP,Pass,Recorded test attempt
+TC30,TS09 (Admission Policy PDF Access),Verify PDF page navigation,TSU06,PASS,Pass,Recorded test attempt
+TC31,TS10 (News Article Access Using the Mouse),Verify mouse navigation from News to the workshop article,TSU02,PASS,Pass,Recorded test attempt
+TC32,TS10 (News Article Access Using the Mouse),Verify opening an available news article,TSU02,PASS,Pass,Recorded test attempt
+TC33,TS10 (News Article Access Using the Mouse),Verify returning to the News listing,TSU02,PASS,Pass,Recorded test attempt
+TC34,TS11 (Homepage and Navigation Functionality),Verify homepage loading,TSU07,PASS,Pass,Recorded test attempt
+TC35,TS11 (Homepage and Navigation Functionality),Verify selected header links,TSU07,PASS,Pass,Recorded test attempt
+TC36,TS11 (Homepage and Navigation Functionality),Verify selected footer links,TSU07,PASS,Pass,Recorded test attempt
+TC37,TS11 (Homepage and Navigation Functionality),Verify an external website link,TSU07,SKIP,Pass,Recorded test attempt
+TC38,TS12 (Login and Logout Functionality),Verify login with valid credentials,TSU08,SKIP,Blocked,Browser prerequisite check
+TC39,TS12 (Login and Logout Functionality),Verify login with an incorrect password,TSU08,SKIP,Blocked,Browser prerequisite check
+TC40,TS12 (Login and Logout Functionality),Verify an empty username,TSU08,PASS,Pass,Recorded test attempt
+TC41,TS12 (Login and Logout Functionality),Verify an empty password,TSU08,SKIP,Blocked,Recorded test attempt
+TC42,TS12 (Login and Logout Functionality),Verify both login fields empty,TSU08,PASS,Pass,Recorded test attempt
+TC43,TS12 (Login and Logout Functionality),Verify password masking,TSU08,PASS,Pass,Recorded test attempt
+TC44,TS12 (Login and Logout Functionality),Verify successful logout,TSU08,SKIP,Blocked,Browser prerequisite check
+TC45,TS12 (Login and Logout Functionality),Verify session termination after logout,TSU08,SKIP,Blocked,Browser prerequisite check
+TC46,TS13 (Password Recovery Functionality),Verify password recovery navigation,TSU08,PASS,Pass,Recorded test attempt
+TC47,TS13 (Password Recovery Functionality),Verify recovery with empty input,TSU08,SKIP,Blocked,Recorded test attempt
+TC48,TS13 (Password Recovery Functionality),Verify invalid recovery email format,TSU08,SKIP,Blocked,Recorded test attempt
+TC49,TS13 (Password Recovery Functionality),Verify authorized password recovery,TSU08,SKIP,Blocked,Browser prerequisite check
+TC50,TS14 (Form Input Validation),Verify valid input format,TSU09,PASS,Pass,Recorded test attempt
+TC51,TS14 (Form Input Validation),Verify empty required fields,TSU09,PASS,Pass,Recorded test attempt
+TC52,TS14 (Form Input Validation),Verify incorrect input format,TSU09,PASS,Pass,Recorded test attempt
+TC53,TS14 (Form Input Validation),Verify input length boundaries,TSU09,SKIP,Blocked,Recorded test attempt
+TC54,TS15 (Website Performance and Latency),Measure homepage initial response time,TSU10,PASS,Pass,Recorded test attempt
+TC55,TS15 (Website Performance and Latency),Measure homepage loading time,TSU10,PASS,Pass,Recorded test attempt
+TC56,TS15 (Website Performance and Latency),Measure search response time,TSU10,PASS,Pass,Recorded test attempt
+TC57,TS15 (Website Performance and Latency),Measure selected page loading times,TSU10,PASS,Pass,Recorded test attempt
+TC58,TS16 (Website Responsiveness),Verify desktop responsiveness,TSU11,PASS,Pass,Recorded test attempt
+TC59,TS16 (Website Responsiveness),Verify tablet responsiveness,TSU11,PASS,Pass,Recorded test attempt
+TC60,TS16 (Website Responsiveness),Verify mobile responsiveness,TSU11,PASS,Fail,Recorded test attempt
+TC61,TS16 (Website Responsiveness),Verify usability on a physical mobile phone,TSU11,PASS,Pass,Recorded test attempt
+TC62,TS17 (Browser Compatibility),Verify navigation on Chrome and Firefox,TSU12,PASS,Pass,Recorded test attempt
+TC63,TS17 (Browser Compatibility),Verify search on Chrome and Firefox,TSU12,PASS,Pass,Recorded test attempt
+TC64,TS18 (Website Portability),Verify navigation on Windows 11 and Arch Linux,TSU13,PASS,Pass,Recorded test attempt
+TC65,TS18 (Website Portability),Verify search on Windows 11 and Arch Linux,TSU13,PASS,Pass,Recorded test attempt
+TC66,TS19 (Website Usability and Accessibility),Verify keyboard navigation,TSU14,SKIP,Pass,Recorded test attempt
+TC67,TS19 (Website Usability and Accessibility),Verify visible keyboard focus,TSU14,PASS,Fail,Recorded test attempt
+TC68,TS19 (Website Usability and Accessibility),Verify readability at 200% zoom,TSU14,PASS,Pass,Recorded test attempt
+TC69,TS19 (Website Usability and Accessibility),Verify form labels and control descriptions,TSU14,FAIL,Fail,Recorded test attempt
+TC70,TS20 (Website Content Quality),Verify displayed images,TSU15,SKIP,Pass,Recorded test attempt
+TC71,TS20 (Website Content Quality),Verify spelling and unintended duplication,TSU15,PASS,Fail,Recorded test attempt
+TC72,TS20 (Website Content Quality),Verify information completeness and consistency,TSU15,SKIP,Fail,Recorded test attempt
