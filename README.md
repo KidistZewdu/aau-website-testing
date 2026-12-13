@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aau-logo.png" alt="Addis Ababa University logo" width="112" />
+</p>
+
 # AAU Website Testing
 
 This student group project uses Java, Selenium WebDriver and TestNG to evaluate selected Addis Ababa University website workflows. The revised catalog has **72 test cases across 20 scenarios**. Each case keeps its original TC01–TC72 number and belongs to one or more of the 15 documented suites.
@@ -35,3 +39,5 @@ The runner uses Chrome by default and supports Firefox. Use `--headed` for a vis
 - [Reviewed results](reports/reviewed-results.csv) contains the public case-level record. Raw execution logs, screenshots and group documents are kept with the coursework records.
 
 The first Git commit contains the earlier ten-case version.
+
+Logo from the [Addis Ababa University website](https://www.aau.edu.et/images/aauLogo.png).
